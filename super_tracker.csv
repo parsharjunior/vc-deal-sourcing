@@ -1,0 +1,4771 @@
+Startup,Founders,Sector,Stage,Source,Notes,Batch,Location,YC_Sector,Clean_Notes,AutoSector,FounderScore
+agency-agents,msitarzewski,Developer Tools / AI,Prototype,GitHub Trending,"A complete AI agency at your fingertips** - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",,,,,AI / Agents,8
+RuView,ruvnet,Developer Tools / AI,Prototype,GitHub Trending,"π RuView: WiFi DensePose turns commodity WiFi signals into real-time human pose estimation, vital sign monitoring, and presence detection — all without a single pixel of video.",,,,,Other,8
+claude-scientific-skills,K-Dense-AI,Developer Tools / AI,Prototype,GitHub Trending,"A set of ready to use Agent Skills for research, science, engineering, analysis, finance and writing.",,,,,AI / Agents,8
+airi,moeru-ai,Developer Tools / AI,Prototype,GitHub Trending,"💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.",,,,,AI / Agents,8
+codebuff,CodebuffAI,Developer Tools / AI,Prototype,GitHub Trending,Generate code from the terminal!,,,,,Other,8
+agentscope,agentscope-ai,Developer Tools / AI,Prototype,GitHub Trending,"Build and run agents you can see, understand and trust.",,,,,AI / Agents,8
+ReMe,agentscope-ai,Developer Tools / AI,Prototype,GitHub Trending,"ReMe: Memory Management Kit for Agents - Remember Me, Refine Me.",,,,,AI / Agents,8
+LMCache,LMCache,Developer Tools / AI,Prototype,GitHub Trending,Supercharge Your LLM with the Fastest KV Cache Layer,,,,,AI / Agents,8
+superset,superset-sh,Developer Tools / AI,Prototype,GitHub Trending,"IDE for the AI Agents Era - Run an army of Claude Code, Codex, etc. on your machine",,,,,AI / Agents,8
+trivy,aquasecurity,Developer Tools / AI,Prototype,GitHub Trending,"Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",,,,,AI / Agents,8
+OpenSandbox,alibaba,Developer Tools / AI,Prototype,GitHub Trending,"OpenSandbox is a general-purpose sandbox platform for AI applications, offering multi-language SDKs, unified sandbox APIs, and Docker/Kubernetes runtimes for scenarios like Coding Agents, GUI Agents, Agent Evaluation, AI Code Execution, and RL Training.",,,,,AI / Agents,8
+"AirbnbSan Francisco, CA, USA
+Book accommodations around the world.
+WINTER 2009
+CONSUMER
+TRAVEL, LEISURE AND TOURISM",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DoorDashSan Francisco, CA, USA
+Restaurant delivery.
+SUMMER 2013
+CONSUMER
+FOOD AND BEVERAGE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CoinbaseSan Francisco, CA, USA
+Buy, sell, and manage cryptocurrencies.
+SUMMER 2012
+FINTECH
+BANKING AND EXCHANGE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GrowwBengaluru, KA, India
+Making financial services simple, transparent and delightful.
+WINTER 2018
+FINTECH
+ASSET MANAGEMENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OkloSanta Clara, CA, USA
+Emission free, always on power from advanced fission power plants.
+SUMMER 2014
+INDUSTRIALS
+ENERGY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"InstacartSan Francisco, CA, USA
+Marketplace for grocery delivery and pickup
+SUMMER 2012
+CONSUMER
+FOOD AND BEVERAGE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MeeshoBengaluru, KA, India
+Democratizing internet commerce for everyone in India
+SUMMER 2016
+B2B
+RETAIL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"EquipmentShareColumbia, MO, USA
+Cloud solutions for the construction industry.
+WINTER 2015
+REAL ESTATE AND CONSTRUCTION
+CONSTRUCTION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DropboxSan Francisco, CA, USA
+Backup and share files in the cloud.
+SUMMER 2007
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Rigetti ComputingBerkeley, CA, USA
+Quantum coherent supercomputing.
+SUMMER 2014
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GitLabSan Francisco, CA, USA
+A complete DevOps platform delivered as a single application.
+WINTER 2015
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BillionToOneMenlo Park, CA, USA
+The genetic testing platform detecting and measuring disease.
+SUMMER 2017
+HEALTHCARE
+DIAGNOSTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MatterportSunnyvale, CA, USA
+Turn physical objects and environments into 3D models in seconds.
+WINTER 2012
+CONSUMER
+VIRTUAL AND AUGMENTED REALITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AmplitudeSan Francisco, CA, USA
+Digital Analytics Platform
+WINTER 2012
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PagerDutySan Francisco, CA, USA
+Real-time visibility into critical apps and services all in one place.
+SUMMER 2010
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Ginkgo BioworksBoston, MA, USA
+Our mission is to make biology easier to engineer.
+SUMMER 2014
+HEALTHCARE
+INDUSTRIAL BIO",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"WeaveLehi, UT, USA
+Customer communication and payments platform.
+WINTER 2014
+B2B
+OFFICE MANAGEMENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Pardes BiosciencesSan Francisco, CA, USA
+We break viruses
+SUMMER 2020
+HEALTHCARE
+DRUG DISCOVERY AND DELIVERY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Embark TrucksSan Francisco, CA, USA
+Self-driving semi trucks.
+WINTER 2016
+INDUSTRIALS
+AUTOMOTIVE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Lucira HealthEmeryville, CA, USA
+Next generation infectious disease test kits
+WINTER 2015
+HEALTHCARE
+DIAGNOSTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MomentusSanta Clara, CA, USA
+The space infrastructure services company
+SUMMER 2018
+INDUSTRIALS
+AVIATION AND SPACE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SegmentSan Francisco, CA, USA
+Software and APIs to collect, clean, and control customer data.
+SUMMER 2011
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AlgoliaSan Francisco, CA, USA
+A developer-friendly and enterprise-grade search API.
+WINTER 2014
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TruebillSilver Spring, MD, USA
+Live your best financial life
+WINTER 2016
+FINTECH
+CONSUMER FINANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TwitchSan Francisco, CA, USA
+A global community creating the future of live entertainment.
+WINTER 2007
+CONSUMER
+CONTENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PlanGridSan Francisco, CA, USA
+Mobile applications for the construction industry.
+WINTER 2012
+REAL ESTATE AND CONSTRUCTION
+CONSTRUCTION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BellabeatSan Francisco, CA, USA
+Tech-powered women's wellness.
+WINTER 2014
+CONSUMER
+CONSUMER ELECTRONICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CruiseSan Francisco, CA, USA
+Self-driving cars.
+WINTER 2014
+INDUSTRIALS
+AUTOMOTIVE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BenchlingSan Francisco, CA, USA
+Unlocking the power of biotech with modern software for modern science
+SUMMER 2012
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CasetextSan Francisco, CA, USA
+We make the world's laws free and understandable.
+SUMMER 2013
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BirdAmsterdam, NH, Netherlands
+The world’s largest omnichannel communications platform
+SUMMER 2016
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BrexSan Francisco, CA, USA
+Business accounts, corporate cards, and spend management software.
+WINTER 2017
+FINTECH
+BANKING AND EXCHANGE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"The AthleticSan Francisco, CA, USA
+Subscription sports media.
+SUMMER 2016
+CONSUMER
+CONTENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CodecademyNew York, NY, USA
+The leading online learning platform for technical skills.
+SUMMER 2011
+EDUCATION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CheckrSan Francisco, CA, USA
+People infrastructure for the future of work
+SUMMER 2014
+B2B
+HUMAN RESOURCES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LeverSan Francisco, CA, USA
+Talent Acquisition Suite that combines ATS + Talent CRM
+SUMMER 2012
+B2B
+RECRUITING AND TALENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ClipboardSan Francisco, CA, USA
+Connects workplaces with professionals nearby.
+WINTER 2017
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"HeapSan Francisco, CA, USA
+Captures user interactions with no code to generate analytics.
+WINTER 2013
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SendwaveBoston, MA, USA
+Instant, no fee international remittances.
+WINTER 2012
+FINTECH
+PAYMENTS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DeelSan Francisco, CA, USA
+The all-in-one HR and payroll platform for global teams
+WINTER 2019
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CleverSan Francisco, CA, USA
+The platform that powers technology in the classroom.
+SUMMER 2012
+EDUCATION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Caper
+Plug-and-play cashier-less retail powered by computer vision and AI
+WINTER 2016
+B2B
+RETAIL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RedditSan Francisco, CA, USA
+The frontpage of the internet.
+SUMMER 2005
+CONSUMER
+CONTENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FivestarsSan Francisco, CA, USA
+Customer loyalty and payments platform for small businesses.
+WINTER 2011
+B2B
+RETAIL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Machine ZonePalo Alto, CA, USA
+Pioneers of mobile social gaming.
+WINTER 2008
+CONSUMER
+GAMING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FaireSan Francisco, CA, USA
+The global online platform empowering independent retail.
+WINTER 2017
+B2B
+RETAIL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FivetranOakland, CA, USA
+The leader in automated data movement
+WINTER 2013
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OptimizelySan Francisco, CA, USA
+The first all-in-one operating system for marketing
+WINTER 2010
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FlexportSan Francisco, CA, USA
+Platform for global logistics.
+WINTER 2014
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"WePayRedwood City, CA, USA
+Payments for platform businesses.
+SUMMER 2009
+FINTECH
+PAYMENTS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"WeeblySan Francisco, CA, USA
+Build a free website that grows with your business.
+WINTER 2007
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Flock SafetyAtlanta, GA, USA
+The first public safety operating system that eliminates crime.
+SUMMER 2017
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SqreenSan Francisco, CA, USA
+Sqreen is the application security platform for the modern enterprise
+WINTER 2018
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"NURXNew York, NY, USA
+Medicine or testing kit, prescribed online and delivered to your door.
+WINTER 2016
+HEALTHCARE
+CONSUMER HEALTH AND WELLNESS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Go1San Francisco, CA, USA
+A learning platform that enables you to train your staff or customers.
+SUMMER 2015
+B2B
+HUMAN RESOURCES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CoreOSSan Francisco, CA, USA
+Open source tools of modern distributed systems.
+SUMMER 2013
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Bear Flag RoboticsNewark, CA, USA
+Autonomous driving technology for farm tractors.
+WINTER 2018
+INDUSTRIALS
+AGRICULTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GOAT GroupLos Angeles, CA, USA
+Platform for the greatest products from the past, present and future.
+WINTER 2011
+CONSUMER
+APPAREL AND COSMETICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"HerokuSan Francisco, CA, USA
+Enabling developers to build and run applications in the cloud.
+WINTER 2008
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GrubMarketSan Francisco, CA, USA
+AI-powered technology enabler and digital transformer of American…
+WINTER 2015
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"HelloSignSan Francisco, CA, USA
+eSignature software for small and mid-market businesses.
+WINTER 2011
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ZenefitsSan Francisco, CA, USA
+HR for small businesses: onboarding, payroll and benefits.
+WINTER 2013
+B2B
+HUMAN RESOURCES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GustoSan Francisco, CA, USA
+Provides growing businesses with everything to take care of their team
+WINTER 2012
+B2B
+HUMAN RESOURCES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"HoneyloveLos Angeles, CA, USA
+Honeylove makes functional undergarments for women
+SUMMER 2018
+CONSUMER
+APPAREL AND COSMETICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Modern FertilitySan Francisco, CA, USA
+At-home fertility test for women who aren't ready for kids right now…
+SUMMER 2017
+HEALTHCARE
+CONSUMER HEALTH AND WELLNESS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CognitoPalo Alto, CA, USA
+Frictionless, modern identity verification that starts with just a…
+SUMMER 2014
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OpenInvestSan Francisco, CA, USA
+Values based personalization at scale for asset and wealth management
+SUMMER 2015
+FINTECH",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MixpanelSan Francisco, CA, USA
+Mixpanel is event analytics for builders that need answers.
+SUMMER 2009
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PaystackLagos, LA, Nigeria
+Modern payments infrastructure for Africa
+WINTER 2016
+FINTECH
+PAYMENTS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Moxion Power Co.Richmond, CA, USA
+Mobile Energy Storage Technology
+WINTER 2021
+INDUSTRIALS
+ENERGY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DrChronoCA, USA
+The essential platform for modern medical practices and patients.
+WINTER 2011
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OMGPopNew York, NY, USA
+An independent flash game studio.
+SUMMER 2006
+CONSUMER
+GAMING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"NewfrontSan Francisco, CA, USA
+Modern insurance brokerage.
+WINTER 2018
+FINTECH
+INSURANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"NorthKitchener, ON, Canada
+Wearable computing hardware: biosignal gesture recognition
+WINTER 2013
+CONSUMER
+VIRTUAL AND AUGMENTED REALITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Nowports
+The core engine of supply chain in LATAM
+WINTER 2019
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OdekoNew York, NY, USA
+Our operations software makes it easier to run--and grow--your cafe
+SUMMER 2019
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GitPrimeDurango, CO, USA
+Visibility and analytics for software development leaders.
+WINTER 2016
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ProxySan Francisco, CA, USA
+Smart ring digital wallet
+SUMMER 2016
+CONSUMER
+CONSUMER ELECTRONICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FutureAdvisorSan Francisco, CA, USA
+The online financial management service for everyone.
+SUMMER 2010
+FINTECH
+CONSUMER FINANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PodiumLehi, UT, USA
+Get more leads. Make more money.
+WINTER 2016
+B2B
+RETAIL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RappiBogotá, Bogota, Colombia
+On-demand delivery and financial services for Latin America.
+WINTER 2016
+CONSUMER
+FOOD AND BEVERAGE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RazorpayBengaluru, KA, India
+India's only full-stack financial solutions company for businesses.
+WINTER 2015
+FINTECH
+PAYMENTS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RipplingSan Francisco, CA, USA
+One place to run all your HR, IT, and Finance. Globally.
+WINTER 2017
+B2B
+HUMAN RESOURCES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Scale AISan Francisco, CA, USA
+Data-centric infrastructure to accelerate the development of AI
+SUMMER 2016
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ScentbirdNew York, NY, USA
+Scentbird is a luxury fragrance subscription service.
+SUMMER 2015
+CONSUMER
+APPAREL AND COSMETICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ScribdSan Francisco, CA, USA
+World's largest online library.
+SUMMER 2006
+CONSUMER
+CONTENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ShipBobChicago, IL, USA
+Providing Amazon level logistics to e-commerce businesses.
+SUMMER 2014
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SmartAssetNew York, NY, USA
+Marketplace connecting consumers to financial advisors
+SUMMER 2012
+FINTECH
+CONSUMER FINANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"StripeSan Francisco, CA, USA
+Economic infrastructure for the internet.
+SUMMER 2009
+FINTECH",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"WaveDakar, Dakar Region, Senegal
+Mobile money app for Africa
+WINTER 2012
+FINTECH
+PAYMENTS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"WebflowSan Francisco, CA, USA
+Professional website design and publishing platform.
+SUMMER 2013
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"WhatnotLos Angeles, CA, USA
+Whatnot is the largest livestream shopping platform in the U.S.
+WINTER 2020
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ZapierMountain View, CA, USA
+The easiest way to automate your work.
+SUMMER 2012
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ZeptoMH, India
+10-Minute Grocery Delivery in India
+WINTER 2021
+CONSUMER
+FOOD AND BEVERAGE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Focal SystemsNew York, NY, USA
+Building the Operating System for B&M Retail using Deep Learning
+WINTER 2016
+B2B
+RETAIL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MioAustin, TX, USA
+Mio powers seamless communication between workplace chat apps.
+WINTER 2016
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DailySan Francisco, CA, USA
+Conversational Voice and Multimodal AI built with Open Source
+WINTER 2016
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PetcubeSan Francisco, CA, USA
+Petcube is on the mission to improve lives of pets and pet owners…
+WINTER 2016
+CONSUMER
+CONSUMER ELECTRONICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OutschoolSan Francisco, CA, USA
+A live online learning platform that empowers kids ages 3–18.
+WINTER 2016
+EDUCATION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MasonSeattle, WA, USA
+Mason is the fastest way to take smart devices from idea to end user
+WINTER 2016
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MagicBusLos Angeles, CA, USA
+We make vanpool simple.
+WINTER 2016
+CONSUMER
+TRANSPORTATION SERVICES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TovalaChicago, IL, USA
+A smart-oven-paired subscription meal service.
+WINTER 2016
+CONSUMER
+HOME AND PERSONAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"iSono HealthSan Francisco, CA, USA
+AI-powered platform for Accessible and Personalized Breast Health…
+WINTER 2016
+HEALTHCARE
+MEDICAL DEVICES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GetAcceptSan Francisco, CA, USA
+Close deals faster. Digitally.
+WINTER 2016
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ChatfuelSan Francisco, CA, USA
+Platform to easily create chatbots to engage with audiences on…
+WINTER 2016
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"YardbookSan Mateo, CA, USA
+Marketplace & Software Revolutionizing Yard Care
+WINTER 2016
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GoCardlessLondon, England, United Kingdom
+We’re building the world’s bank payment network.
+SUMMER 2011
+FINTECH
+CONSUMER FINANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Stealth WorkerMenlo Park, CA, USA
+Information Security (Cyber Security), Compliance and Privacy (GDPR &…
+WINTER 2016
+B2B
+RECRUITING AND TALENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DeepgramSan Francisco, CA, USA
+Building foundational AI for speech transcription and understanding.
+WINTER 2016
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SOUNDBOKSCopenhagen, Denmark
+We're creating the loudest battery-driven speaker on the market
+WINTER 2016
+CONSUMER
+CONSUMER ELECTRONICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LatticeSan Francisco, CA, USA
+Modern people management platform.
+WINTER 2016
+B2B
+HUMAN RESOURCES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MuxSan Francisco, CA, USA
+Video infrastructure for developers
+WINTER 2016
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Human InterestSan Francisco, CA, USA
+The 401(k) for small and medium-sized businesses.
+SUMMER 2015
+B2B
+HUMAN RESOURCES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Flirtey (SkyDrop)Reno, NV, USA
+Flirtey is the world’s first commercial drone delivery service and…
+SUMMER 2015
+INDUSTRIALS
+DRONES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Eight SleepNew York, NY, USA
+The sleep fitness company.
+SUMMER 2015
+CONSUMER
+HOME AND PERSONAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"InstaworkSan Francisco, CA, USA
+A flexible work app that connects businesses with hourly workers.
+SUMMER 2015
+B2B
+RECRUITING AND TALENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Cofactor GenomicsSt. Louis, MO, USA
+Cofactor closes the precision medicine gap with predictive diagnostics
+SUMMER 2015
+HEALTHCARE
+DIAGNOSTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Click & GrowPalo Alto, CA, USA
+Click & Grow makes indoor urban gardens and farms that take complete…
+SUMMER 2015
+CONSUMER
+HOME AND PERSONAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BitmovinSan Francisco, CA, USA
+Powers OTT online video providers with video developer tools.
+SUMMER 2015
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TetraScienceBoston, MA, USA
+The only R&D data cloud for life sciences
+SUMMER 2015
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"The Ticket FairyLos Angeles, CA, USA
+Revenue generation for live events
+SUMMER 2015
+CONSUMER
+TRAVEL, LEISURE AND TOURISM",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Font AwesomeBentonville, AR, USA
+Icons and social logos for your website.
+SUMMER 2015
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"80,000 HoursLondon, England, United Kingdom
+An online guide that tells talented graduates how to maximise the…
+SUMMER 2015
+UNSPECIFIED",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"XenditJakarta, Jakarta, Indonesia
+Provides payment infrastructure for Southeast Asia
+SUMMER 2015
+FINTECH
+PAYMENTS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Shred VideoSan Francisco, CA, USA
+Shred Video builds automated video & photo systems that allow…
+SUMMER 2015
+CONSUMER
+CONTENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Shape (ShapeScale)San Francisco, CA, USA
+ShapeScale is a personal 3D scanner and fitness tracker that…
+SUMMER 2015
+CONSUMER
+CONSUMER ELECTRONICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RedCarpetUpGurugram, HR, India
+Credit cards for Indians that banks cannot see
+SUMMER 2015
+FINTECH
+CONSUMER FINANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Plate IQNew York, NY, USA
+Automated Accounts Payable
+SUMMER 2015
+FINTECH
+PAYMENTS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PickTraceLos Angeles, CA, USA
+Workforce Management for Large Farms
+SUMMER 2015
+INDUSTRIALS
+AGRICULTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FountainSan Francisco, CA, USA
+High volume hiring made simple
+SUMMER 2015
+B2B
+RECRUITING AND TALENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MicrohealthNew York, NY, USA
+Digital hematology
+SUMMER 2015
+HEALTHCARE
+CONSUMER HEALTH AND WELLNESS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ZeplinSan Francisco, CA, USA
+Deliver on the Promise of Design
+SUMMER 2015
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MarkhorSan Francisco, CA, USA
+Markhor is a DTC company that works with craftsmen to make shoes and…
+SUMMER 2015
+CONSUMER
+APPAREL AND COSMETICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Circle Medical
+Modern primary care via video and in-person
+SUMMER 2015
+HEALTHCARE
+CONSUMER HEALTH AND WELLNESS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GiveCampusWashington, DC, USA
+The fundraising platform for schools.
+SUMMER 2015
+EDUCATION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Drip CapitalMH, India
+Digital trade finance and B2B commerce company
+SUMMER 2015
+FINTECH",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ChaldalDhaka, Dhaka Division, Bangladesh
+SUMMER 2015
+CONSUMER
+FOOD AND BEVERAGE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ClerkyPalo Alto, CA, USA
+Makes legal paperwork easy for startups and their attorneys.
+SUMMER 2011
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BodyportSan Francisco, CA, USA
+Predicting and preventing heart disease.
+SUMMER 2015
+HEALTHCARE
+CONSUMER HEALTH AND WELLNESS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Verge Genomics
+We use human data and AI to develop better drugs faster.
+SUMMER 2015
+HEALTHCARE
+DRUG DISCOVERY AND DELIVERY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Thrive AgritechNew York, NY, USA
+We design and manufacture energy efficient LED lighting fixtures for…
+SUMMER 2015
+INDUSTRIALS
+AGRICULTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TesorioSan Francisco, CA, USA
+Tesorio is the cash flow performance platform that helps finance…
+SUMMER 2015
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AgileMDSan Francisco, CA, USA
+Predictive analytics and clinical pathways for hospitals
+SUMMER 2011
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ReachRedwood City, CA, USA
+Long range, wireless energy distribution that scales
+SUMMER 2015
+INDUSTRIALS
+ENERGY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SunFarmerKathmandu, Central Development Region, Nepal
+Reliable and affordable solar energy in developing countries.
+SUMMER 2015
+INDUSTRIALS
+CLIMATE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Confident LIMSPalo Alto, CA, USA
+Laboratory Information Management System (LIMS) serving…
+SUMMER 2015
+B2B
+OPERATIONS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Branch8Kowloon, Hong Kong
+Branch8 helps sellers to list and manage products on e-commerce…
+SUMMER 2015
+B2B
+RETAIL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Heroic LabsLondon, England, United Kingdom
+Social Infrastructure for Games; Makers of Nakama game server, Satori…
+SUMMER 2015
+CONSUMER
+GAMING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SnapMagicSan Francisco, CA, USA
+AI copilot for electronics design
+SUMMER 2015
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Scope ARSan Francisco, CA, USA
+Scope AR is the leading provider of User Guided Augmented Reality…
+SUMMER 2015
+CONSUMER
+VIRTUAL AND AUGMENTED REALITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PartnerStackToronto, ON, Canada
+PartnerStack is a full stack solution for partnerships.
+SUMMER 2015
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AssemblySouth San Francisco, CA, USA
+Advanced manufacturing and distribution solutions (for China-based…
+SUMMER 2015
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GemnoteSan Leandro, CA, USA
+Gemnote is the easiest way to design, create and send custom products.
+SUMMER 2015
+B2B
+OFFICE MANAGEMENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"New StoryAtlanta, GA, USA
+We pioneer solutions to end the global housing crisis by empowering…
+SUMMER 2015
+REAL ESTATE AND CONSTRUCTION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"IroncladSan Francisco, CA, USA
+Digital contracting platform for legal teams.
+SUMMER 2015
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Leaders In TechSan Francisco, CA, USA
+Become the leader your company needs.
+SUMMER 2015
+UNSPECIFIED",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"teaBOTToronto, ON, Canada
+A robot that makes tea!
+SUMMER 2015
+B2B
+HUMAN RESOURCES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TeleportOakland, CA, USA
+The Infrastructure Identity Company
+SUMMER 2015
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LuggSan Francisco, CA, USA
+Move anything, anytime, anywhere
+SUMMER 2015
+CONSUMER
+HOME AND PERSONAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ShasqiSan Francisco, CA, USA
+Targeting Cancer with Click Chemistry
+WINTER 2015
+HEALTHCARE
+DRUG DISCOVERY AND DELIVERY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MashginPalo Alto, CA, USA
+Self-Checkout using Computer Vision.
+WINTER 2015
+B2B
+RETAIL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"NimbleRxRedwood City, CA, USA
+On-demand prescription delivery.
+WINTER 2015
+HEALTHCARE
+CONSUMER HEALTH AND WELLNESS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"QuartzyHayward, CA, USA
+Marketplace for life science supplies.
+SUMMER 2011
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ReplikaSan Francisco, CA, USA
+Replika is an AI friend that you can talk to designed to make you…
+WINTER 2015
+CONSUMER
+CONTENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Tara AISan Jose, CA, USA
+Meet Tara AI, your new engineering efficiency co-pilot.
+WINTER 2015
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FlipLos Angeles, CA, USA
+Community-driven marketplace for sneakers.
+WINTER 2015
+CONSUMER
+APPAREL AND COSMETICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"X-ZellSingapore, Singapore
+Early, pain-free cancer detection.
+WINTER 2015
+HEALTHCARE
+DIAGNOSTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ZenflowSouth San Francisco, CA, USA
+Medical device that provides a more effective, less invasive…
+WINTER 2015
+HEALTHCARE
+MEDICAL DEVICES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TabLondon, England, United Kingdom
+Revolutionising the way travellers discover, plan and book a trip
+WINTER 2015
+CONSUMER
+TRAVEL, LEISURE AND TOURISM",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"StreakRemote
+Streak transforms Gmail into a powerful CRM
+SUMMER 2011
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MeadowSan Francisco, CA, USA
+Point of Sale and Compliance SaaS for Cannabis Dispensaries
+WINTER 2015
+B2B
+RETAIL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Level FramesNY, USA
+Software eats custom framing
+WINTER 2015
+CONSUMER
+HOME AND PERSONAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Industrial MicrobesAlameda, CA, USA
+We design and build microbes to make chemicals greener at lower cost.
+WINTER 2015
+HEALTHCARE
+INDUSTRIAL BIO",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GiveffectNew York, NY, USA
+Fundraising, Volunteer and Donor Management SaaS for nonprofits.
+WINTER 2015
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"eBrandvalueMountain View, CA, USA
+Real-time Nielsen ratings for Brands.Accelerate marketing and product…
+WINTER 2015
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"QuantierraNew York, NY, USA
+Sourcing investment real estate
+WINTER 2015
+REAL ESTATE AND CONSTRUCTION
+HOUSING AND REAL ESTATE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CleanlyNew York, NY, USA
+Laundry & Dry Cleaning delivered.
+WINTER 2015
+CONSUMER
+HOME AND PERSONAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ResolveNew York, NY, USA
+Software to accelerate construction by finding issues in 3D BIM
+WINTER 2015
+REAL ESTATE AND CONSTRUCTION
+CONSTRUCTION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MakrwatchNew York, NY, USA
+Scale new user acquisition with YouTube Creators
+WINTER 2015
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TeamNoteHong Kong, Hong Kong
+Mobile Productivity(Slack for mobile workforces)
+WINTER 2015
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TempoSan Francisco, CA, USA
+Live home fitness training powered by computer vision.
+WINTER 2015
+HEALTHCARE
+CONSUMER HEALTH AND WELLNESS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SIRUMPalo Alto, CA, USA
+SIRUM is a “match.com” for unused medicine. We connect institutional…
+WINTER 2015
+UNSPECIFIED",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Sails Co.Austin, TX, USA
+Full-service web, mobile, & cloud studio providing professional…
+WINTER 2015
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ReadMeSan Francisco, CA, USA
+Beautiful, personalized, interactive developer hubs
+WINTER 2015
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BuildScienceNiagara Falls, NY, USA
+The operating system for commercial buildings.
+WINTER 2015
+REAL ESTATE AND CONSTRUCTION
+HOUSING AND REAL ESTATE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PlatziSan Francisco, CA, USA
+Latin America's School of Technology
+WINTER 2015
+EDUCATION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LabdoorSan Francisco, CA, USA
+Labdoor is building the trusted online drugstore.
+WINTER 2015
+CONSUMER
+FOOD AND BEVERAGE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GiveMeTapLondon, England, United Kingdom
+We produce & sell stainless steel water bottles that enables people…
+WINTER 2015
+CONSUMER
+HOME AND PERSONAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BankjoyTroy, MI, USA
+An end-to-end digital banking solution for banks and credit unions
+WINTER 2015
+FINTECH
+BANKING AND EXCHANGE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ZeitviewSanta Monica, CA, USA
+Inspection software for renewable energy & sustainable infrastructure
+WINTER 2015
+INDUSTRIALS
+DRONES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"The Human UtilityOakland, CA, USA
+The Human Utility seeks to eliminate water service disconnections for…
+WINTER 2015
+UNSPECIFIED",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Democracy EarthMadrid, Community of Madrid, Spain
+Censorship resistant democracies.
+WINTER 2015
+UNSPECIFIED",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OneSignalSan Mateo, CA, USA
+Engage customers through personalized omni-channel messaging
+SUMMER 2011
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Numerion LabsSan Francisco, CA, USA
+Artificial intelligence for drug discovery.
+WINTER 2015
+HEALTHCARE
+DRUG DISCOVERY AND DELIVERY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BrightMexico City, CDMX, Mexico
+Sunrun for the developing world
+WINTER 2015
+INDUSTRIALS
+ENERGY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MagicWashington, DC, USA
+Extremely talented assistants for busy people
+WINTER 2015
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MezmoSan Jose, CA, USA
+Observability platform to control all of your log data
+WINTER 2015
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Akido LabsLos Angeles, CA, USA
+Rebuilding healthcare with AI at the core
+WINTER 2015
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"QventusSan Francisco, CA, USA
+We automate operations for hospitals and health systems
+WINTER 2015
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Bayes ImpactSan Francisco, CA, USA
+Tech nonprofit building the future of public services.
+SUMMER 2014
+UNSPECIFIED",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Helion EnergyEverett, WA, USA
+Building the world's first fusion power plant
+SUMMER 2014
+INDUSTRIALS
+ENERGY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"HackerRankSanta Clara, CA, USA
+Change the world to value skills over pedigree
+SUMMER 2011
+B2B
+RECRUITING AND TALENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FrontSan Francisco, CA, USA
+Customer communications hub for building strong relationships
+SUMMER 2014
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ApolloSan Francisco, CA, USA
+Apollo helps engineering teams accelerate delivery
+SUMMER 2011
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RoomstormRedwood City, CA, USA
+Real time B2B hotel room marketplace for various industries…
+SUMMER 2014
+CONSUMER
+TRAVEL, LEISURE AND TOURISM",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"HiveKitchener, ON, Canada
+Marketing automation for event promoters (email, sms, ads, CRM)
+SUMMER 2014
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TenjinSan Francisco, CA, USA
+Mobile marketing analytics and infrastructure
+SUMMER 2014
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SpotAngelsSan Francisco, CA, USA
+Waze for parking
+SUMMER 2014
+CONSUMER
+TRANSPORTATION SERVICES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"UserGemsAustria
+AI-powered sales solution based on your best customers
+SUMMER 2014
+B2B
+RECRUITING AND TALENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SFOXLos Angeles, CA, USA
+Crypto-currency trading platform.
+SUMMER 2014
+FINTECH
+BANKING AND EXCHANGE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PicnicHealthSan Francisco, CA, USA
+Empowering Patients for Deep Real World Data
+SUMMER 2014
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PermutiveLondon, England, United Kingdom
+Rebuilding data in advertising to protect privacy
+SUMMER 2014
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AlchemyWaterloo, ON, Canada
+Nanotechnology-enabled coatings for automotive and defence sectors
+SUMMER 2014
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MTailorSan Francisco, CA, USA
+Get measured by your phone in under 30 seconds for perfect fitting…
+SUMMER 2014
+CONSUMER
+APPAREL AND COSMETICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MetricWireKitchener, ON, Canada
+Mobile surveys for researchers
+SUMMER 2014
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Protocol LabsPalo Alto, CA, USA
+Protocol Labs makes internet protocols: IPFS, Filecoin, and more.
+SUMMER 2014
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GreentoeNew York, NY, USA
+""Name Your Price"" for products
+SUMMER 2014
+CONSUMER
+CONSUMER ELECTRONICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"HyperpadLondon, ON, Canada
+Create, Share, Play Mobile Games on the iPad.
+SUMMER 2014
+CONSUMER
+GAMING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FlaviarNew York, NY, USA
+Try-at-home service for fine spirits
+SUMMER 2014
+CONSUMER
+FOOD AND BEVERAGE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ClearBengaluru, KA, India
+Fintech SaaS platform for invoices, taxes, wealth management & credit.
+SUMMER 2014
+FINTECH
+CONSUMER FINANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BillforwardSan Francisco, CA, USA
+Subscription billing, rate plan management and analytics as a…
+SUMMER 2014
+FINTECH
+PAYMENTS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BackpackSan Francisco, CA, USA
+Marketplace to get stuff from overseas
+SUMMER 2014
+CONSUMER
+HOME AND PERSONAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Immunity ProjectSan Francisco, CA, USA
+The free HIV vaccine.
+WINTER 2014
+UNSPECIFIED",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DyspatchVictoria, BC, Canada
+Two products to help everyone email better. Dyspatch.io - Email…
+WINTER 2014
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OpenCurriculumMountain View, CA, USA
+Helping K-12 teachers and school administrators build awesome…
+WINTER 2014
+UNSPECIFIED",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MixerBoxPalo Alto, CA, USA
+AI Super-Apps to Live Easier | The anything anytime superapps…
+WINTER 2014
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Y Combinator
+FINTECH",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GBatteriesOttawa, ON, Canada
+Enabling li-ion batteries to charge ultra fast without compromising…
+WINTER 2014
+INDUSTRIALS
+CLIMATE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ZincSan Francisco, CA, USA
+The secret backbone of e-commerce.
+WINTER 2014
+B2B
+RETAIL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ZidishaSterling, VA, USA
+Direct P2P lending across the international wealth divide.
+WINTER 2014
+FINTECH
+CREDIT AND LENDING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TrueVaultSan Francisco, CA, USA
+We make Privacy Software for SMBs.
+WINTER 2014
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GuestyTel Aviv-Yafo, Tel Aviv District, Israel
+The management platform for the short term rental industry.
+WINTER 2014
+REAL ESTATE AND CONSTRUCTION
+HOUSING AND REAL ESTATE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SnapdocsSan Francisco, CA, USA
+digital mortgage closing
+WINTER 2014
+REAL ESTATE AND CONSTRUCTION
+HOUSING AND REAL ESTATE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MedmonkMilpitas, CA, USA
+A tool for pharmacists to find funding for patients who are unable to…
+WINTER 2012
+HEALTHCARE
+HEALTHCARE SERVICES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ShoobsLondon, England, United Kingdom
+We help you find and book tickets to great entertainment events that…
+WINTER 2014
+CONSUMER
+TRAVEL, LEISURE AND TOURISM",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PushbulletSan Francisco, CA, USA
+Push things to your other things.
+WINTER 2014
+CONSUMER
+HOME AND PERSONAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PovioSan Francisco, CA, USA
+Engineering and Design that Fuels Startup Success
+WINTER 2014
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PiinPointKitchener, ON, Canada
+PiinPoint helps businesses find the best locations for growth
+WINTER 2014
+B2B
+OFFICE MANAGEMENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"One DegreeSan Francisco, CA, USA
+One Degree is a nonprofit organization that makes it easy for…
+WINTER 2014
+UNSPECIFIED",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MBXSan Francisco, CA, USA
+A global multi-brand beauty and personal care startup.
+WINTER 2014
+CONSUMER
+APPAREL AND COSMETICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"EmailioRemote
+Email built for wellness
+WINTER 2014
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CodeNowChicago, IL, USA
+Our mission is to diversify the talent pipeline of students who…
+WINTER 2014
+UNSPECIFIED",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CodeCombatSan Francisco, CA, USA
+Game that teaches computer science to middle and high school kids.
+WINTER 2014
+EDUCATION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Noora HealthBengaluru, KA, India
+Training patients and their families with health skills
+WINTER 2014
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CamblySan Francisco, CA, USA
+On-demand access to English tutors over video chat.
+WINTER 2014
+EDUCATION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AptDecoNew York, NY, USA
+AptDeco is the easiest way to buy and sell used furniture
+WINTER 2014
+CONSUMER
+HOME AND PERSONAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CareMessageSan Francisco, CA, USA
+Patient engagement for low-income populations
+WINTER 2014
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AmbitionChattanooga, TN, USA
+Coaching and gamification software for sales teams.
+WINTER 2014
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AirHelpRemote
+AirHelp helps air passengers get compensation for delayed, cancelled…
+WINTER 2014
+CONSUMER
+TRAVEL, LEISURE AND TOURISM",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"42San Francisco, CA, USA
+Analytics stack for omnichannel retailers and brands
+WINTER 2014
+B2B
+RETAIL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"True LinkSan Francisco, CA, USA
+Financial Services for Financial Caregivers.
+SUMMER 2013
+FINTECH",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ReebeeKitchener, ON, Canada
+Flyer app.
+SUMMER 2013
+CONSUMER
+HOME AND PERSONAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LobSan Francisco, CA, USA
+Lob is the only automation platform that transforms direct mail into…
+SUMMER 2013
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Panorama EducationBoston, MA, USA
+Improving education for every student.
+SUMMER 2013
+EDUCATION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CratejoyAustin, TX, USA
+Cratejoy is the platform for subscriptions
+SUMMER 2013
+B2B
+RETAIL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Estimote, Inc.Kraków, Lesser Poland Voivodeship, Poland
+Location intelligence platform
+SUMMER 2013
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"EasyPostSan Francisco, CA, USA
+The shipping infrastructure of the internet.
+SUMMER 2013
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AssetaNewport Beach, CA, USA
+Marketplace for industrial spare parts and capital equipment.
+SUMMER 2013
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Per VicesToronto, ON, Canada
+Building Mission Critical Software Defined Radio products.
+WINTER 2012
+INDUSTRIALS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"7cupsVirginia Beach, VA, USA
+7 Cups is an emotional support service that matches up people that…
+SUMMER 2013
+HEALTHCARE
+HEALTHCARE SERVICES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"WatsiSan Francisco, CA, USA
+Watsi is the first global crowdfunding platform for medical…
+WINTER 2013
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GoldbellyNew York, NY, USA
+Empowering restaurants and small food makers to ship nationwide.
+WINTER 2013
+CONSUMER
+FOOD AND BEVERAGE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"WevorceBothell, WA, USA
+Changing divorce for good by making it a way less horrible experience…
+WINTER 2013
+CONSUMER
+HOME AND PERSONAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"WefunderSan Francisco, CA, USA
+We're Robinhood for pre-IPO startups. Everyone can invest $100.
+WINTER 2013
+FINTECH
+ASSET MANAGEMENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SimplyInsuredSan Francisco, CA, USA
+We sell health insurance to small businesses 100% online.
+WINTER 2013
+HEALTHCARE
+HEALTHCARE SERVICES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CircuitHubLondon, England, United Kingdom
+On-Demand Electronics Manufacturing
+WINTER 2012
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ExperimentHonolulu, HI, USA
+crowdfunding platform for science
+WINTER 2013
+HEALTHCARE
+HEALTHCARE SERVICES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RADARNew York, NY, USA
+RADAR is building technology to completely transform the in-store…
+WINTER 2013
+B2B
+RETAIL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LollipuffMountain View, CA, USA
+Online Auctions for Authentic (Women's) Designer Goods
+WINTER 2013
+CONSUMER
+APPAREL AND COSMETICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"StrikinglyShanghai, Shanghai, China
+The easiest way to create a beautiful, mobile optimized website.
+WINTER 2013
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"InfluxDataSan Francisco, CA, USA
+The platform for building and operating time series applications.
+WINTER 2013
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"EtleapSan Francisco, CA, USA
+Etleap is an ETL solution for creating perfect data pipelines.
+WINTER 2013
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CheetahSan Francisco, CA, USA
+Fastest, easiest, and most affordable way for small business owners…
+WINTER 2013
+B2B
+RETAIL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LawdingoNew York, NY, USA
+Lawdingo provides virtual paralegal services to law firms.
+WINTER 2013
+CONSUMER
+HOME AND PERSONAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PadletSan Francisco, CA, USA
+Papyrus → Parchment → Paper → Padlet
+WINTER 2013
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BuildZoomSan Francisco, CA, USA
+BuildZoom is a better way to remodel. We connect homeowners to the…
+WINTER 2013
+CONSUMER
+HOME AND PERSONAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CircuitLabRedwood City, CA, USA
+Online circuit simulator and electronic schematic editor.
+WINTER 2013
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"StyleUpNew York, NY, USA
+StyleUp brings effortless joy to getting dressed with daily,…
+WINTER 2013
+CONSUMER
+APPAREL AND COSMETICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"9gagHong Kong, Hong Kong
+Make the world happier.
+SUMMER 2012
+CONSUMER
+SOCIAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SvbtleSan Francisco, CA, USA
+A publishing platform.
+SUMMER 2012
+CONSUMER
+CONTENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PlivoAustin, TX, USA
+Voice AI Agents for customer engagement, including WhatsApp, SMS &…
+SUMMER 2012
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Double RoboticsBurlingame, CA, USA
+Telepresence robots
+SUMMER 2012
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"VastrmBurlingame, CA, USA
+Mass customized active apparel. We are building a full turn key…
+SUMMER 2012
+CONSUMER
+APPAREL AND COSMETICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FlightfoxBoulder, CO, USA
+A platform to plan, book and manage global and group travel.
+SUMMER 2012
+B2B
+OPERATIONS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BackerKitSan Francisco, CA, USA
+The only end-to-end crowdfunding platform built for today’s creators
+SUMMER 2012
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SubmittableMissoula, MT, USA
+The best way to launch, manage and measure social impact programs
+SUMMER 2012
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"NewsBlurSan Francisco, CA, USA
+NewsBlur is a personalized news reader
+SUMMER 2012
+CONSUMER
+CONTENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OctaveWealthSan Francisco, CA, USA
+The 401(k) that helps you grow
+SUMMER 2012
+B2B
+HUMAN RESOURCES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"UpwaveSan Francisco, CA, USA
+Marketing analytics for the world's biggest brand marketers
+SUMMER 2012
+B2B
+OPERATIONS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"EligibleNY, USA
+Insurance Billing APIs for Healthcare Businesses
+SUMMER 2012
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FundersClubSan Francisco, CA, USA
+Online VC
+SUMMER 2012
+FINTECH
+ASSET MANAGEMENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ZentailColumbia, MD, USA
+We're making ecommerce simple connecting brands with sales channels
+SUMMER 2012
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MattermostPalo Alto, CA, USA
+Secure Collaboration for Technical Teams
+SUMMER 2012
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"HealthSherpaSacramento, CA, USA
+Private sector Healthcare.gov.
+SUMMER 2012
+HEALTHCARE
+HEALTHCARE SERVICES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Human DxSan Francisco, CA, USA
+The Human Diagnosis Project.
+SUMMER 2012
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Mth SenseSan Jose, CA, USA
+We're a mobile on-device profiling and ad-serving platform initially…
+SUMMER 2012
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RainforestSan Francisco, CA, USA
+no-code end-to-end testing that integrates with any CI/CD pipeline
+SUMMER 2012
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ScreenleapSan Carlos, CA, USA
+One-click screen sharing with installation-free viewing on all devices
+WINTER 2012
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BuxferSanta Clara, CA, USA
+Buxfer helps you make better spending decisions by making it easy to…
+WINTER 2007
+FINTECH
+CONSUMER FINANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"VirtualminMountain View, CA, USA
+WINTER 2007
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Blue Frog GamingAkron, OH, USA
+SUMMER 2007
+CONSUMER
+GAMING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CleverDeckIstanbul, Istanbul, Turkey
+Collaborate with an artist to commission original artwork you'll live…
+WINTER 2012
+EDUCATION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Datost
+AI data analyst in Slack. Democratize data.
+SPRING 2026
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Arga LabsSan Francisco, CA, USA
+The validation framework for AI agents
+SPRING 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"qomplementSan Francisco, CA, USA
+AI Agents for Document Filling
+SPRING 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Cardinal
+AI Platform for Precision Outbound
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"WideframeSan Francisco, CA, USA
+AI agent for video work outside the NLE
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MartiniSan Francisco, CA, USA
+Collaborative AI-native filmmaking for professionals
+WINTER 2026
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Condor Energy
+Energy OS enabling reliable, cheap and sustainable electricity supply.
+WINTER 2026
+INDUSTRIALS
+ENERGY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Resonate
+The first AI-native messaging platform.
+WINTER 2026
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ShofoSan Francisco, CA, USA
+Common Crawl for Video
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Wayco
+AI operator for legal case referrals
+WINTER 2026
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"UnifoldNew York, NY, USA
+Multi-chain deposit and payment infrastructure
+WINTER 2026
+FINTECH
+PAYMENTS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Carrot LabsSan Francisco, CA, USA
+Continuous Learning Platform for AI Agents
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Aurorin CADSan Francisco, CA, USA
+We help hardware companies ship faster
+WINTER 2026
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DAIVIN!San Francisco, CA, USA
+Tankless Dive Gear - Breath Autonomy at Sea, Land & Space
+WINTER 2026
+INDUSTRIALS
+DEFENSE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GrazeMateSan Francisco, CA, USA
+Robot Cowboys that Herd Cattle with AI Drones
+WINTER 2026
+INDUSTRIALS
+AGRICULTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Origami RoboticsMillbrae, CA, USA
+Manipulate Anything Robot
+WINTER 2026
+INDUSTRIALS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Librar Labs
+The next generation of the intelligence layer for the physical world
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Rubric AISan Francisco, CA, USA
+Post-training research and product lab
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Zymbly
+Automates admin for aircraft technicians
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RitivelSan Francisco, CA, USA
+AI-native platform for regulatory document submission
+WINTER 2026
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Polymorph
+Personalized notifs & attribution for consumer and self-serve apps
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PollinateSan Francisco, CA, USA
+AI Agents for the supply chain.
+WINTER 2026
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SpotPaySan Francisco, CA, USA
+Cross-border Personal Finance on Stablecoins
+WINTER 2026
+FINTECH
+CONSUMER FINANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"VOYGR
+Real-world place intelligence for AI apps and agents
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MochaCareSan Francisco, CA, USA
+AI-Supercharged Humans for Home Care Agency Growth
+WINTER 2026
+B2B
+OPERATIONS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"VelaSan Francisco, CA, USA
+The AI Scheduling Assistant that truly knows you.
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"VeriadSan Francisco, CA, USA
+AI compliance officers
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Talking ComputersSan Francisco, CA, USA
+AI Communication Lab
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Copperlane
+Agents for Mortgage Origination
+WINTER 2026
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Tsenta
+AI-Native, On-Device Job Automation
+SUMMER 2026
+CONSUMER
+JOB AND CAREER SERVICES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CanarySan Francisco, CA, USA
+The first AI QA engineer that understands your codebase
+WINTER 2026
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GradeSan Francisco, CA, USA
+Payroll for performance
+WINTER 2026
+FINTECH
+PAYMENTS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Sila
+Agent & Team Communication Workspace
+WINTER 2026
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MavenSan Francisco, CA, USA
+Payments for Voice Agents
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ModaSan Francisco, CA, USA
+The reliability & monitoring layer your AI agents need.
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"The Token CompanySan Francisco, CA, USA
+Compression middleware that improves LLM outputs
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BeeSafe AISan Francisco, CA, USA
+Stopping Scams Before They Reach Your Customers
+WINTER 2026
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Fed10San Francisco, CA, USA
+AI agents that replace your policy consultants
+WINTER 2026
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Squid
+AI-powered grid planning in your browser 🦑 (squid.energy)
+WINTER 2026
+INDUSTRIALS
+ENERGY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CrowSan Francisco, CA, USA
+Let users control your app through chat
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Scout OutSan Francisco, CA, USA
+AI generated proposals for residential construction projects
+WINTER 2026
+REAL ESTATE AND CONSTRUCTION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BookoSan Francisco, CA, USA
+Dynamic pricing for businesses that sell time slots
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CorelayerSan Francisco, CA, USA
+AI on-call engineer that debugs using data
+WINTER 2026
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"General Legal
+The AI native law firm for growth stage companies
+WINTER 2026
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FortSan Francisco, CA, USA
+Strength Tracking Wearable
+WINTER 2026
+CONSUMER
+CONSUMER ELECTRONICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Balance
+Full-Stack AI Accounting
+WINTER 2026
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ChasiNew York, NY, USA
+AI Revenue Engine for the Equipment Industry
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Remy AISan Francisco, CA, USA
+Automating dexterous tasks in warehouses
+WINTER 2026
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"o11San Francisco, CA, USA
+The AI Agent Inside Every App
+WINTER 2026
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DoomersionSan Francisco, CA, USA
+Doomscroll to learn languages
+WINTER 2026
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Sequence MarketsNew York, NY, USA
+Low latency infrastructure for fragmented crypto markets
+WINTER 2026
+FINTECH",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Ditto BiosciencesSan Francisco, CA, USA
+Evolutionary therapies for autoimmune disease
+WINTER 2026
+HEALTHCARE
+DRUG DISCOVERY AND DELIVERY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Servo7Amsterdam, NH, Netherlands
+Simple and rapidly deployed robots for industry work
+WINTER 2026
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ArzuleSan Francisco, CA, USA
+AI-native revenue engine, starting with B2B partnerships
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Voxel Energy
+Energy independent data centers with solar and repurposed batteries.
+WINTER 2026
+INDUSTRIALS
+ENERGY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PolymathSan Francisco, CA, USA
+Automating RL environment generation
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Bubble Lab
+Your ops super-employee in Slack
+WINTER 2026
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Pocket
+Take Notes in the Real World
+WINTER 2026
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ByteportSan Francisco, CA, USA
+Global upload acceleration for 1GB-100TB files.
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Constellation Space
+AI for space mission assurance.
+WINTER 2026
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MendralSan Francisco, CA, USA
+AI DevOps Engineer
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AxionOrbital SpaceSan Francisco, CA, USA
+Foundation models for 24/7 Earth Observation
+WINTER 2026
+INDUSTRIALS
+AVIATION AND SPACE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OximySan Francisco, CA, USA
+The system of record for enterprise AI usage.
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CarettaSan Francisco, CA, USA
+Realtime AI for Sales Calls
+WINTER 2026
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Samora AISan Francisco, CA, USA
+Multilingual voice agents with safe human escalation when needed
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Human ArchiveSan Francisco, CA, USA
+Multimodal data provider for robotics learning
+WINTER 2026
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ForumSan Francisco, CA, USA
+The first regulated exchange to trade on attention.
+WINTER 2026
+FINTECH",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"sitefireSan Francisco, CA, USA
+Marketing suite for the agentic web
+WINTER 2026
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RobbySan Francisco, CA, USA
+Agentic revenue growth for home service businesses.
+WINTER 2026
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Ressl AISan Francisco, CA, USA
+AI Transformation for the Trades
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"EmdashSan Francisco, CA, USA
+Open-source Agentic Development Environment
+WINTER 2026
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Congruent
+We build radars for end-to-end autonomy
+WINTER 2026
+INDUSTRIALS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ReframeSan Francisco, CA, USA
+AI agents to automate hardware procurement
+WINTER 2026
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ValenceSan Francisco, CA, USA
+Unified prediction markets trading platform
+WINTER 2026
+FINTECH
+CONSUMER FINANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"9 MothersAustin, TX, USA
+AI weapon systems
+SPRING 2026
+INDUSTRIALS
+DEFENSE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ApproximaSan Francisco, CA, USA
+Your software should build itself.
+WINTER 2026
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TraverseSan Francisco, CA, USA
+Data research company building RL envs for non-deterministic work
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Revion
+Intelligence for Automotive Operations
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MaywoodNew York, NY, USA
+AI for M&A
+WINTER 2026
+FINTECH
+BANKING AND EXCHANGE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Fenrock AI (YC W26)San Francisco, CA, USA
+The most powerful AI agents for Financial Crime Compliance
+WINTER 2026
+FINTECH",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"End CloseSan Francisco, CA, USA
+AI powered reconciliation for high-volume payments companies
+WINTER 2026
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ChamberSan Francisco, CA, USA
+Autopiloting your AI infrastructure
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Patientdesk.ai
+AI voice agent for patient calls & admin workflows
+WINTER 2026
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Visibl SemiconductorsSan Francisco, CA, USA
+AI agents for chip design.
+WINTER 2026
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Synthetic Sciences
+AI co-scientists that run research end-to-end
+WINTER 2026
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Seeing Systems
+AI Drone Systems for Defence
+WINTER 2026
+INDUSTRIALS
+DEFENSE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Jinba
+Automate any enterprise workflow through chat
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CardboardSan Francisco, CA, USA
+Agentic video editor
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PranaSan Francisco, CA, USA
+An AI primary care doctor in your pocket
+WINTER 2026
+HEALTHCARE
+CONSUMER HEALTH AND WELLNESS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Rhizome AIJersey City, NJ, USA
+Always know what the FDA thinks
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Pax HistoriaSan Francisco, CA, USA
+The first AI-powered grand strategy platform
+WINTER 2026
+CONSUMER
+GAMING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Hex SecuritySan Francisco, CA, USA
+Agentic Offensive Security at Scale
+WINTER 2026
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Laurence
+RL for performance marketing
+WINTER 2026
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Terminal UseSan Francisco, CA, USA
+Vercel for background agents
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OvershootSan Francisco, CA, USA
+Enable developers to build and run AI vision applications
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CajalSan Francisco, CA, USA
+Scaling formal verification to accelerate scientific discovery
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ProximittySan Francisco, CA, USA
+Autonomous loan servicing and collections
+WINTER 2026
+FINTECH
+CREDIT AND LENDING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"StiltaSan Francisco, CA, USA
+Agentic AI for patent attorneys
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"UnissonSan Francisco, CA, USA
+The AI product specialist for customer-facing teams
+WINTER 2026
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"IncidentFoxSan Francisco, CA, USA
+AI SRE agent that triages, coordinates, and fixes production incidents
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CompresrSan Francisco, CA, USA
+LLM-native context compression
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Opalite HealthPalo Alto, CA, USA
+Solving language barriers in healthcare
+WINTER 2026
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Confluence LabsSan Francisco, CA, USA
+We're an AI research lab focused on learning efficiency
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Mango MedicalSan Francisco, CA, USA
+We simulate orthopedic surgeries based on CT scans
+WINTER 2026
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Sponge
+Financial infrastructure for the agent economy
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Terranox AISan Francisco, CA, USA
+AI-powered uranium exploration
+WINTER 2026
+INDUSTRIALS
+ENERGY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OrthogonalSan Francisco, CA, USA
+Agentic Payments for APIs
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PerfectlySan Francisco, CA, USA
+The AI-native Recruiting Operating System
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Fern (Formerly Ishiki Labs)
+Realtime AI starting with sales
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SparklesSan Francisco, CA, USA
+Make everyone on your team an engineer
+WINTER 2026
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"EigenPalSan Francisco, CA, USA
+AI Document Workflows for Enterprises
+WINTER 2026
+B2B
+OPERATIONS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SalusSan Francisco, CA, USA
+Guardrails to validate your agent's actions before they execute
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Arcline
+Startup legal work handled by elite lawyers & same-day turnaround
+WINTER 2026
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RamAInSan Francisco, CA, USA
+Super fast computer-use agents to build AI employees.
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DroneTector
+Technology to detect and track hostile drones
+WINTER 2026
+INDUSTRIALS
+DRONES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Beyond Reach Labs
+Space solar arrays that grow to the size of a football field in orbit
+WINTER 2026
+INDUSTRIALS
+AVIATION AND SPACE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OctaPulse
+Robotics and computer vision to automate fish farming from hatchery…
+WINTER 2026
+INDUSTRIALS
+CLIMATE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CodeWispSan Francisco, CA, USA
+Anyone can create real games with AI
+WINTER 2026
+CONSUMER
+GAMING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AshrSan Francisco, CA, USA
+Mimic Users in Your Production Environment to Catch Agent Fails
+WINTER 2026
+B2B
+HUMAN RESOURCES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AemonSan Francisco, CA, USA
+The AI R&D Engineer
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LuelSan Francisco, CA, USA
+Turning everyday words and actions into usable training data.
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RoboDockSan Francisco, CA, USA
+Robots that run autonomous depots for autonomous fleets.
+WINTER 2026
+INDUSTRIALS
+ENERGY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SkillsyncSan Francisco, CA, USA
+Find anyone in open source
+WINTER 2026
+B2B
+HUMAN RESOURCES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MouseCatNew York, NY, USA
+The AI Toolkit for Risk Teams
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ZatannaSan Francisco, CA, USA
+Request Based Scraping Infrastructure
+WINTER 2026
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AutoSitu
+AI-native workspace for municipal development review
+WINTER 2026
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"VerdexSan Francisco, CA, USA
+Satellite Imagery Verification for Insurance
+WINTER 2026
+FINTECH
+INSURANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Cumulus LabsSan Francisco, CA, USA
+Performant serverless GPU inference
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Tepali
+AI-native operating system for medspas
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"21st.devSan Francisco, CA, USA
+Orchestration layer for coding agents
+WINTER 2026
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AvoiceSan Francisco, CA, USA
+Harvey for Architecture
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Kyten TechnologiesSeattle, WA, USA
+Custom aerospace-grade battery pack factory
+WINTER 2026
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ZeroSettle
+Avoid the 30% App Store Tax by Supporting Direct Billing in your App
+WINTER 2026
+FINTECH
+PAYMENTS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CarsonSan Francisco, CA, USA
+more capable than Cowork, more secure than OpenClaw
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Bujo AISan Francisco, CA, USA
+AI voice & chat agents for sales and customer support at large B2C…
+SPRING 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Piris LabsSan Francisco, CA, USA
+Inference at Light Speed
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CellTypeNew York, NY, USA
+The agentic drug company. We simulate human biology.
+WINTER 2026
+HEALTHCARE
+DRUG DISCOVERY AND DELIVERY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BurtSan Francisco, CA, USA
+AI teammates for logistics
+WINTER 2026
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"EnvariantSan Francisco, CA, USA
+Interpretability and reasoning infra for foundation models.
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CascadeSan Francisco, CA, USA
+Making Autonomous Intelligence Safe & Reliable
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Beacon HealthNew York, NY, USA
+AI Agents for Primary Care
+WINTER 2026
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Strand AISan Francisco, CA, USA
+Curated multimodal datasets for biology AI
+WINTER 2026
+HEALTHCARE
+DRUG DISCOVERY AND DELIVERY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Clam (formerly Baseframe)San Francisco, CA, USA
+Enterprise-grade security for broad-access AI Agents like OpenClaw
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ProtentSan Francisco, CA, USA
+Protent turns passive surveillance into proactive intelligence.
+WINTER 2026
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Cofia
+AI automations that write themselves
+WINTER 2026
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LegalOSSan Francisco, CA, USA
+The AI-powered law firm for complex work visas
+WINTER 2026
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SentrialSan Francisco, CA, USA
+Production Monitoring for AI Agents
+WINTER 2026
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"10x ScienceSan Francisco, CA, USA
+The AI-native platform for next-generation protein characterization.
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"REV1San Francisco, CA, USA
+Shortening hardware design cycles by automating post-CAD work
+WINTER 2026
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"shortkit
+We make enterprise-scale short-form video really simple.
+WINTER 2026
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AsimovSan Francisco, CA, USA
+Internet-scale marketplace for robot training data
+WINTER 2026
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LexiusSan Francisco, CA, USA
+AI Security Guards
+WINTER 2026
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Axis
+An AI Trading System for Commodities Markets
+WINTER 2026
+FINTECH",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SonarlySan Francisco, CA, USA
+The AI that fixes production
+WINTER 2026
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Docura HealthSan Francisco, CA, USA
+AI-Native Medico-Legal Firm
+WINTER 2026
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LanceSan Francisco, CA, USA
+Your Hotel's Best Employees
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RunAnywhere
+The default way of running On-Device AI at Scale
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LucentSan Francisco, CA, USA
+AI that automatically watches your session replays to detect bugs.
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Ruma CareSan Francisco, CA, USA
+We help clinics get patients on biologics faster
+WINTER 2026
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BitsSan Francisco, CA, USA
+Fast and Safe OpenClaw on the cloud
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"KitaSan Francisco, CA, USA
+Turn documents into signals for lenders
+WINTER 2026
+FINTECH",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SyntropySan Francisco, CA, USA
+Ship code like a power user from day one.
+WINTER 2026
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"One RobotSan Francisco, CA, USA
+World models for VLA evals and training.
+WINTER 2026
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DiditSan Francisco, CA, USA
+All-in-one identity platform for fast human verification.
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TensolSan Francisco, CA, USA
+AI Employees for your Business, Powered by OpenClaw
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PantaSan Francisco, CA, USA
+Commercial insurance brokerage run by AI agents. Scales like software.
+WINTER 2026
+FINTECH
+INSURANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Payna
+Crypto/fintech compliance simplified.
+WINTER 2026
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OriginSan Francisco, CA, USA
+AI for safer cell & gene therapies
+WINTER 2026
+HEALTHCARE
+DRUG DISCOVERY AND DELIVERY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"HlabsAustin, TX, USA
+Making an industrial supply chain for building robots in the USA
+WINTER 2026
+INDUSTRIALS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Eos AISan Francisco, CA, USA
+The autonomous operating system for healthcare
+WINTER 2026
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ValgoSan Mateo, CA, USA
+Algorithmic safety validation tools for autonomy.
+WINTER 2026
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ARC Prize FoundationRemote
+AI benchmarks that measure general intelligence and inspire new ideas
+WINTER 2026
+INDUSTRIALS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CorveraSan Francisco, CA, USA
+AI agents for CPG brands
+WINTER 2026
+B2B
+OPERATIONS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FullSeam
+FullSeam is an AI employee for finance and accounting teams.
+WINTER 2026
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CatchBack CardsSan Francisco, CA, USA
+a platform for maximizing the thrill of collecting trading cards
+WINTER 2026
+CONSUMER
+GAMING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MantisNew York, NY, USA
+Physics-Enhanced Datasets for Low-Resource Machine Learning
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"HaladirSan Francisco, CA, USA
+Building Operational Superintelligence.
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ClaimGlide
+AI automated prior-auths for private medical practices
+WINTER 2026
+HEALTHCARE
+HEALTHCARE SERVICES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Inviscid AISan Francisco, CA, USA
+Real-time Building Simulations to Optimize Energy and Operational…
+WINTER 2026
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Coasts
+Localhost service isolation and orchestration for git worktrees
+FALL 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Zephyr FusionSan Diego, CA, USA
+Powering tomorrow's industrial revolution in space
+FALL 2025
+INDUSTRIALS
+ENERGY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MayflowerSan Francisco, CA, USA
+AI plug-in that automates HR immigration screening and compliance
+FALL 2025
+GOVERNMENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"itemSan Francisco, CA, USA
+The AI-Native CRM that works for you
+FALL 2025
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Crosslayer LabsSan Francisco, CA, USA
+Protect, monitor and defend your Internet presence
+WINTER 2026
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RivetSan Francisco, CA, USA
+Visual editor to design in production code
+FALL 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OpenrollStockholm, Stockholm County, Sweden
+AI-Native Workday
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Fixpoint
+Uber for AI trainers and human-in-the-loop supervisors
+FALL 2025
+B2B
+HUMAN RESOURCES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BearSan Francisco, CA, USA
+Marketing Stack for AI Agents
+FALL 2025
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MossSan Mateo, CA, USA
+Real-time semantic search for Conversational AI
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ZarnaSan Francisco, CA, USA
+AI Associates for Private Capital
+FALL 2025
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MarkItSan Francisco, CA, USA
+AI Agents for Trade Compliance - Saving Companies from Tariffs
+FALL 2025
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Dome
+A unified API for prediction markets, like Kalshi and Polymarket
+FALL 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"VoltairSan Francisco, CA, USA
+Self Charging Drones
+WINTER 2026
+INDUSTRIALS
+DRONES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ClicksSan Francisco, CA, USA
+Computer use agents to automate all back-office work
+FALL 2025
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Fastshot
+Lovable for mobile apps
+FALL 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Vector LegalSan Francisco, CA, USA
+AI Law Firm + Legal Tech Platform for Startups
+WINTER 2026
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ShoptiquesNew York, NY, USA
+Shoptiques.com lets you shop the world's best local boutiques online.
+WINTER 2012
+CONSUMER
+APPAREL AND COSMETICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ClaybirdSan Francisco, CA, USA
+The full-stack AI ad company
+FALL 2025
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LunaBillSan Francisco, CA, USA
+AI Voice callers for healthcare billing teams
+FALL 2025
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Axial Composites Industries
+Carbon Fiber Manufacturing at the Speed of Software
+FALL 2025
+INDUSTRIALS
+AVIATION AND SPACE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"VelvetSan Francisco, CA, USA
+Data for world models
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DiligenceSquaredSan Francisco, CA, USA
+AI-powered market due diligence for investment decisions
+FALL 2025
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Amera
+Automating claims processing workflows for health insurance payers.
+FALL 2025
+FINTECH
+INSURANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Forge RoboticsSan Francisco, CA, USA
+A robotics intelligence system for metal fabrication
+FALL 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BlumaSan Francisco, CA, USA
+Canva for short-form video ads
+FALL 2025
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LightberrySan Francisco, CA, USA
+The social brain for robots.
+FALL 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"The Hog
+AI Demand Gen for Companies
+FALL 2025
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Telemetron
+Support and Operations Platform for Hardware Companies
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Boom AISan Francisco, CA, USA
+AI growth team for e-commerce brands
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Freeport MarketsNew York, NY, USA
+Tradable Twitter Feed
+FALL 2025
+FINTECH
+CONSUMER FINANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MiniswapSan Francisco, CA, USA
+The Marketplace for Complex Hobbies
+FALL 2025
+CONSUMER
+GAMING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Rovi HealthNew York, NY, USA
+AI healthcare concierge for employees
+FALL 2025
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Castari
+Vercel for AI Agents – One click deploy for the Claude Agent SDK
+FALL 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"General AstronauticsSan Francisco, CA, USA
+The Space Robotics Company
+WINTER 2026
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"JarminSan Francisco, CA, USA
+24/7 Machine Learning Engineer employees
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ExonicSan Francisco, CA, USA
+Unsupervised Biological AI
+FALL 2025
+HEALTHCARE
+DRUG DISCOVERY AND DELIVERY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LemmaSan Francisco, CA, USA
+Continuous learning for AI agents
+FALL 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Mantle
+Build internal agents to automate back office work with one prompt
+FALL 2025
+B2B
+OPERATIONS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Karumi
+The Waymo of Personalized demos
+FALL 2025
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"IcarusLos Angeles, CA, USA
+Stratospheric birds for defense
+FALL 2025
+INDUSTRIALS
+DEFENSE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Sava
+Building the future of trusts
+FALL 2025
+FINTECH",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DenkiSan Francisco, CA, USA
+The full-stack AI financial audit firm
+FALL 2025
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ArctenSan Francisco, CA, USA
+We make any product AI-native in an afternoon
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MetorialRemote
+The infra layer for AI integrations.
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Kalpa Labs
+Scaling Generalist Speech models
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Absurd
+AI Brand and Performance Ads at Scale
+FALL 2025
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Clad LabsSan Francisco, CA, USA
+the brainrot ide
+FALL 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Automax.aiSan Francisco, CA, USA
+AI native real-estate appraisal firm
+FALL 2025
+REAL ESTATE AND CONSTRUCTION
+HOUSING AND REAL ESTATE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SpecificStockholm, Stockholm County, Sweden
+AWS for coding agents
+FALL 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PrimerSan Francisco, CA, USA
+AI Product Demos
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"NarrativeSan Francisco, CA, USA
+AI-Powered Sports Highlights
+FALL 2025
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Crunched
+Excel AI analyst for Power Users
+FALL 2025
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Lua Global Inc
+The mid-market agent platform
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Spatial AIPalo Alto, CA, USA
+Data for robot foundational models
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SourcebotSan Francisco, CA, USA
+Helping humans and AI agents understand massive codebases
+FALL 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Zalos
+Computer Agents for Finance tasks like reconciliation, in your system!
+FALL 2025
+B2B
+OPERATIONS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"HireGlideSan Francisco, CA, USA
+The AI-native job board
+FALL 2025
+B2B
+RECRUITING AND TALENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AsideSan Francisco, CA, USA
+Live answer copilot for enterprise tech sales
+FALL 2025
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Scott AINew York, NY, USA
+Agentic Workspace for Engineering Team Alignment
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"EverestSan Francisco, CA, USA
+AI agents for IT services
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Expected ParrotCambridge, MA, USA
+Simulate your customers with AI agents
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Imagine AISan Francisco, CA, USA
+We build B2B content for your entire team
+FALL 2025
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Anto BiosciencesSan Francisco, CA, USA
+A Foundation Model for Microbial Communities.
+FALL 2025
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Patent WatchToronto, ON, Canada
+AI for detecting patent infringements
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"s2.devSan Francisco, CA, USA
+API for unlimited, durable, real-time streams
+FALL 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Tornyol
+We build micro-drones that kill mosquitoes.
+FALL 2025
+CONSUMER
+CONSUMER ELECTRONICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Nucleo
+The first Agentic platform for Oncology
+FALL 2025
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LeadbaySan Francisco, CA, USA
+Discover and qualify SMB leads that couldn't be found before.
+FALL 2025
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Pixley AISan Francisco, CA, USA
+The first platform where parents & kids can co-create AI cartoon shows
+FALL 2025
+CONSUMER
+CONTENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Cortex AISan Francisco, CA, USA
+Large-scale real-world robot & human data for embodied AI
+FALL 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"InspectorSan Francisco, CA, USA
+AI IDE for front-end development
+FALL 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ThesisSan Francisco, CA, USA
+An AI lab at your fingertips.
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OxusSan Francisco, CA, USA
+AI-powered automation for internal audit workflows
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Play HealthBoulder, CO, USA
+Perimenopause Care Platform
+FALL 2025
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Casey
+Casey is the first global AI-native insurance brokerage
+FALL 2025
+FINTECH
+INSURANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SelfinSan Francisco, CA, USA
+Building the first AI Bank
+FALL 2025
+FINTECH
+CONSUMER FINANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CompyleSan Francisco, CA, USA
+The coding agent that actually collaborates with you
+FALL 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LexiSan Francisco, CA, USA
+AI Associates for Corporate Law
+FALL 2025
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Codyco
+The AI Reservation Team for Hotel Groups
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ComplyDo
+Global Compliance for Enterprises
+FALL 2025
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BraviSan Francisco, CA, USA
+The AI operating system powering home services businesses
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RovrSan Francisco, CA, USA
+AI FDE Engine that runs your engineering workflows
+FALL 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Sunflower
+Building the Sobriety Platform for the future of Superintelligence. 🌻
+FALL 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CaptainSan Francisco, CA, USA
+Accurate knowledge search that scales
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RedaptoSan Francisco, CA, USA
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ArticulateSan Francisco, CA, USA
+Automatic Construction Drawing Clash Detection
+FALL 2025
+REAL ESTATE AND CONSTRUCTION
+CONSTRUCTION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Aleph LabSan Francisco, CA, USA
+AI language buddy in the games kids love
+FALL 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LogicalSan Francisco, CA, USA
+A proactive desktop copilot. Clippy, but actually good.
+FALL 2025
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Agentic FabriqSunnyvale, CA, USA
+Okta for Agents.
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TravoSan Francisco, CA, USA
+We use AI to collect and analyze real estate data
+WINTER 2026
+REAL ESTATE AND CONSTRUCTION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TensrSan Francisco, CA, USA
+Fully autonomous robotic factories
+FALL 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Kestrel AISan Francisco, CA, USA
+AI-Native Cloud Incident Response Platform
+FALL 2025
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LogosGuardSan Francisco, CA, USA
+The risk management software for enterprises adopting AI
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SciloopSan Francisco, CA, USA
+AI Co-Scientist that automates ML experimentation and analysis.
+FALL 2025
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Multifactor
+Zero-trust authentication, authorization, and auditing for AI agents
+FALL 2025
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Allus AIAtlanta, GA, USA
+Transforming manufacturing with our next-gen Vision Foundation Model
+FALL 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Unsiloed AISan Francisco, CA, USA
+API for parsing multimodal unstructured data
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SF Tensor
+Infrastructure for AI labs to focus on research.
+FALL 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AnswerThis
+End-to-end workspace to accelerate scientific discovery
+FALL 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"NivaraSan Francisco, CA, USA
+The intelligence layer for how your teams use AI
+FALL 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LakoniaSan Francisco, CA, USA
+Delivering AI-powered situational awareness in tactical environments.
+FALL 2025
+GOVERNMENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SellRazeSan Francisco, CA, USA
+The fastest way to sell online.
+FALL 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Mod AI
+The First AI Email Client for Accounting
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Semble AISan Francisco, CA, USA
+Autonomous building-system design for construction companies.
+FALL 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Flick
+Figma + Cursor, for AI Filmmaking
+FALL 2025
+CONSUMER
+CONTENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"hillclimbSan Francisco, CA, USA
+The world's first human superintelligence community
+FALL 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AtlasGridMountain View, CA, USA
+Accelerate Product Iteration
+FALL 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Wardstone
+Satellites for Missile Defense
+FALL 2025
+INDUSTRIALS
+AVIATION AND SPACE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"NessieSan Francisco, CA, USA
+Shareable AI Brains for Everyone
+FALL 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Hypercubic
+AI to maintain and modernize COBOL.
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Cranston AISan Francisco, CA, USA
+Full Stack AI Accounting Firm
+FALL 2025
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Questom
+AI Agents for B2B Sales
+FALL 2025
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Velum LabsSan Francisco, CA, USA
+The OS for data quality across any stack
+WINTER 2026
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Veria LabsSan Francisco, CA, USA
+Continuous AI pentesting that finds and fixes vulnerabilities
+FALL 2025
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"IrisSan Francisco, CA, USA
+The Digital Extension of Yourself
+FALL 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PlayVisionSan Francisco, CA, USA
+AI Moneyball for Sports
+FALL 2025
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"KoyalSan Francisco, CA, USA
+Agentic AI Filmmaking Platform
+FALL 2025
+CONSUMER
+CONTENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Kaigo HealthSan Francisco, CA, USA
+AI outpatient care workforce
+FALL 2025
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"NorraSan Francisco, CA, USA
+Automating equipment operations for nursing facilities
+FALL 2025
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LunavoSan Francisco, CA, USA
+Lunavo is the AI assistant for carriers.
+FALL 2025
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DariSan Francisco, CA, USA
+An API to build the most reliable browser use agents
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"The Context CompanySan Francisco, CA, USA
+Monitor AI agents and understand user behavior
+FALL 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SorceSan Francisco, CA, USA
+Tinder for jobs
+FALL 2025
+B2B
+HUMAN RESOURCES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Caddy
+The voice interface that works proactively for you
+FALL 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Alt-XSan Francisco, CA, USA
+Automation for institutional-grade financial modeling in Excel
+FALL 2025
+FINTECH",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Locus
+Payment infrastructure for AI agents
+FALL 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Deeptrace
+AI agents for on-call
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Aspect
+AI Visual Understanding for Multimodal Data
+FALL 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ScoopSan Francisco, CA, USA
+Automating regulatory submissions for life sciences
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"HyperspellSan Francisco, CA, USA
+Memory for AI Agents
+FALL 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Bolna AIBengaluru, KA, India
+Voice AI to enable India's next billion
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"NexusBrussels, Brussels, Belgium
+We help non-technical teams build AI agents without engineers
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ZavoSan Francisco, CA, USA
+AI Point of Sale for Restaurants
+FALL 2025
+FINTECH
+PAYMENTS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MOVEdotSan Francisco, CA, USA
+AI Agents for Hardware Engineering
+FALL 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ParrotSan Francisco, CA, USA
+TikTok for language learning
+FALL 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Brickwise
+AI property manager for landlords and estate agents
+FALL 2025
+REAL ESTATE AND CONSTRUCTION
+HOUSING AND REAL ESTATE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Parse
+Build an API to interact with any website.
+FALL 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Structured AI
+AI workforce for Construction Engineering
+FALL 2025
+REAL ESTATE AND CONSTRUCTION
+CONSTRUCTION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"UplaneSan Francisco, CA, USA
+Replace marketing agencies with AI
+FALL 2025
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AirCapsSan Francisco, CA, USA
+The AI copilot for in-person conversations.
+FALL 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BrickantaStockholm, Stockholm County, Sweden
+Construction's AI platform for bid analysis, estimation and…
+FALL 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"F2New York, NY, USA
+The AI platform for private markets investors
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RemedySan Francisco, CA, USA
+AI Agents for Pharmacies
+FALL 2025
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SemioticSan Francisco, CA, USA
+Studio-Grade Design at Scale
+FALL 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LapisSan Francisco, CA, USA
+AI Image Ads for Meta, Linkedin, and Google
+FALL 2025
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"EfferenceSan Francisco, CA, USA
+FALL 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Nox MetalsDetroit, MI, USA
+Supplying America's Industrial Base
+SUMMER 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DigipalsSan Francisco, CA, USA
+The future of Social in the age of AI
+FALL 2025
+CONSUMER
+SOCIAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Blue
+The first voice assistant that can control every app on your iPhone
+SUMMER 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Mixy
+Make mashups without knowing how to DJ
+FALL 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PalomaSan Francisco, CA, USA
+AI-native CRM for putting post-sales operations on autopilot
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Uplift AI
+Foundational Voice Models for regional languages
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RealRootsSan Francisco, CA, USA
+AI social app for women
+SUMMER 2025
+CONSUMER
+SOCIAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Luminal
+Making AI run fast on any hardware.
+SUMMER 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FreyaSan Francisco, CA, USA
+Voice AI for Enterprises
+SUMMER 2025
+FINTECH",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"burntSan Francisco, CA, USA
+Agentic Operating System for Food Supply Chain
+SUMMER 2025
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Avent
+AI agents for industrial commerce
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RuvoSão Paulo, SP, Brazil
+The Global Dollar App for Brazil
+SUMMER 2025
+FINTECH",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"VeritusSan Francisco, CA, USA
+AI agents for the consumer lending industry
+SUMMER 2025
+FINTECH
+CREDIT AND LENDING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OutroveSan Francisco, CA, USA
+Ultra-realistic AI Recruiter
+SUMMER 2025
+B2B
+RECRUITING AND TALENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"NOSO LABS
+Build AI agents for field technicians to diagnose and sell 10x better
+SUMMER 2025
+INDUSTRIALS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Vulcan TechnologiesAustin, TX, USA
+AI regulatory drafting and compliance
+SUMMER 2025
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Bizzy AISan Francisco, CA, USA
+Bizzy works 24/7 so you never miss a lead.
+SUMMER 2025
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Spotlight RealtyNew York, NY, USA
+AI powered brokerage reducing residential rental commissions in NYC…
+SUMMER 2025
+REAL ESTATE AND CONSTRUCTION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"InterfereNew York, NY, USA
+Build software that never breaks
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MunifyRemote
+The Cross-Border Neobank for the Middle East
+SUMMER 2025
+FINTECH",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RowFlowNew York, NY, USA
+Replacing forms with AI conversations
+SUMMER 2025
+B2B
+OPERATIONS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TectoAISan Francisco, CA, USA
+A Platform for AI Governance
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DuraniumAlameda, CA, USA
+Reshoring critical metal production
+SUMMER 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Perspectives HealthChicago, IL, USA
+Automating away admin for behavioral health clinics
+SUMMER 2025
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ModelenceSan Francisco, CA, USA
+The full-stack platform for agentic development
+SUMMER 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Magnetic
+AI Tax Preparer for CPA firms
+SUMMER 2025
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FleetlineNew York, NY, USA
+Optimizing fleet planning with data driven algorithms
+SUMMER 2025
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ClodoSan Francisco, CA, USA
+Vibe GTM. Execute your outbound ideas with just a prompt
+SUMMER 2025
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"stagewise
+The frontend coding agent for real codebases.
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Flywheel AISan Francisco, CA, USA
+Waymo for excavators
+SUMMER 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Button ComputerSan Francisco, CA, USA
+Button is the wearable AI that can talk.
+WINTER 2026
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Juxta
+Building a GPS alternative 100x more powerful with no hardware needed.
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OkibiSan Francisco, CA, USA
+Build AI coworkers using natural language, it's Lovable for agents
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PollenSan Francisco, CA, USA
+AI Agents for Customer Success
+WINTER 2026
+B2B
+OPERATIONS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"dScribe AIOlathe, KS, USA
+Computer vision for bulk inventory tracking
+SUMMER 2025
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"KERNELSan Francisco, CA, USA
+Crazy fast, open source infra for AI agents to use the Internet
+SUMMER 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ReacherSan Francisco, CA, USA
+We automate creator marketing for the world's largest brands
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Certus AISan Francisco, CA, USA
+Replacing the restaurant phone line with Voice AI
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Hera
+AI Motion Designer
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"NotteSan Francisco, CA, USA
+Reliable Web Agents for Enterprise
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PallySan Francisco, CA, USA
+Intelligent Unified Inbox + Personal CRM
+SUMMER 2025
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LocataNew York, NY, USA
+AI Referral Automation for Primary Care Clinics
+SUMMER 2025
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FernstoneNew York, NY, USA
+Full-stack insurance brokerage for businesses.
+FALL 2025
+FINTECH
+INSURANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Pleom
+Agentic Business Intelligence
+SUMMER 2025
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Convexia
+The world's first AI-maximalist pharma company
+SUMMER 2025
+HEALTHCARE
+DRUG DISCOVERY AND DELIVERY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SigmanticAIDublin, CA, USA
+The Cursor for Chip Design - Delivering Silicon-Ready Chip Designs…
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OpennoteSan Francisco, CA, USA
+The notebook that thinks with you.
+SUMMER 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Sira
+AI Native Rippling for Deskless Workers
+SUMMER 2025
+B2B
+HUMAN RESOURCES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"F4San Francisco, CA, USA
+Automating compliance checks for engineering drawings
+SUMMER 2025
+INDUSTRIALS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MetisSan Francisco, CA, USA
+Infrastructure to build reliable agents
+SUMMER 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"EdenNew York, NY, USA
+Synthetic data + simulators for sales demos
+SUMMER 2025
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AlturMexico City, CDMX, Mexico
+Voice AI Agents for Debt Collection
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PARES AISan Francisco, CA, USA
+Helping commercial real estate brokers find and close more deals.
+SUMMER 2025
+REAL ESTATE AND CONSTRUCTION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Avelis Health
+We audit medical claims for self-insured employers and health plans.
+SUMMER 2025
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Nautilus
+AI platform to grow and to optimize car washes
+SUMMER 2025
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"HumoniqSan Francisco, CA, USA
+AI-Native BPO for travel & transport
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PalaceNew York, NY, USA
+Palace plans, coordinates, and executes daily ops for trucking fleets
+SUMMER 2025
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"IdlerSan Francisco, CA, USA
+Reinforcement learning environments.
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Floot
+The easiest way for non-coders to build apps with AI.
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Alara
+Procurement Platform for Dental Offices
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Socratix AI
+AI coworkers for fraud and risk teams.
+SUMMER 2025
+B2B
+OPERATIONS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Minimal AI
+AI Agents for E-commerce Customer Support
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Risely AI
+AI agents that automate administrative work across college campuses.
+SUMMER 2025
+EDUCATION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OmnaraSan Francisco, CA, USA
+Mobile & Web Interface for Claude Code & Codex
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"KnowlifySan Francisco, CA, USA
+Convert textual content into explainer videos in < 15s
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Autosana
+AI Agents for Mobile & Web QA
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AprilSan Francisco, CA, USA
+Voice AI Executive Assistant
+SUMMER 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Iron Grid
+AI Insurance for hardware.
+SUMMER 2025
+FINTECH
+INSURANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FintoMunich, BY, Germany
+AI accounting for enterprise finance teams
+SUMMER 2025
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Autumn AISan Francisco, CA, USA
+Stalk your prospects at scale.
+WINTER 2026
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MotivesLondon, England, United Kingdom
+Consumer focus groups run by AI
+SUMMER 2025
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RellingSan Francisco, CA, USA
+RL and Research Infrastructure for Robotics & World Models
+SUMMER 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Char
+Open source AI notepad for meetings
+SUMMER 2025
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Manufact (formerly mcp-use)
+Open source SDK & cloud infrastructure for MCP Servers & ChatGPT Apps
+SUMMER 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"NovaflowSan Francisco, CA, USA
+The AI data analyst for biology labs
+SUMMER 2025
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Perseus Defense
+America's Golden Dome for Drones
+SUMMER 2025
+INDUSTRIALS
+DEFENSE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PhasesSan Francisco, CA, USA
+Automating clinical trials, starting with patient recruitment.
+SUMMER 2025
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Solva
+Automates insurance claims and stops incorrect payouts
+SUMMER 2025
+FINTECH
+INSURANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Albacore Inc.Philadelphia, PA, USA
+Autonomous undersea vehicles to deter maritime invasions.
+SUMMER 2025
+GOVERNMENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GoRiffSan Francisco, CA, USA
+Cursor for music production
+SUMMER 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Mimos
+Helping companies rank in AI search
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Nozomio
+Context augmentation for agents
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"VibeFlow
+Lovable, n8n and a database all in one platform
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Comena
+AI agents for distributors and manufacturers to automate order entry.
+SUMMER 2025
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"NormalSan Francisco, CA, USA
+Deploying and integrating useful robots
+SUMMER 2025
+INDUSTRIALS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GhostEyeNew York, NY, USA
+Vulnerability Management for Human Risk
+SUMMER 2025
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Channel3New York, NY, USA
+Database of every product on the internet
+SUMMER 2025
+B2B
+RETAIL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"EpicenterSan Francisco, CA, USA
+ChatGPT's memory feature in an open, portable format
+SUMMER 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CostreamSan Francisco, CA, USA
+Indexing human dialogue through digital products
+SUMMER 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"EmbedderSan Francisco, CA, USA
+Cursor for Firmware
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Flai
+We Bring Customers to Your Dealership
+SUMMER 2025
+INDUSTRIALS
+AUTOMOTIVE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"b12 LabsSan Francisco, CA, USA
+Chemical Copilot for Pharma and Biotech
+SUMMER 2025
+HEALTHCARE
+DRUG DISCOVERY AND DELIVERY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Fulcrum
+The agentic debugger for AI systems
+SUMMER 2025
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TraceSan Francisco, CA, USA
+Context-aware orchestration between humans and AI.
+SUMMER 2025
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"InterfaceNew York, NY, USA
+The frontier lab for visual simulation
+SUMMER 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"IronLedger.ai
+AI agents for property accounting
+SUMMER 2025
+REAL ESTATE AND CONSTRUCTION
+HOUSING AND REAL ESTATE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DoeSan Francisco, CA, USA
+The boring stuff, handled. Everything else, supercharged.
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Louiza LabsSan Francisco, CA, USA
+Hebbia for Pharmaceutical Evidence
+SUMMER 2025
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Parachute
+Infrastructure for hospitals to monitor and deploy clinical AI
+SUMMER 2025
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RiverbankSan Francisco, CA, USA
+AI-native Red Teaming and Offensive Security
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Kalinda
+Deep research for class action law firms
+SUMMER 2025
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Stellon LabsSan Francisco, CA, USA
+Building tiny frontier AI models that run on edge devices
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BootLoopSan Francisco, CA, USA
+Firmware in minutes, not months - rigorously tested on real hardware
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Nexa LabsSan Francisco, CA, USA
+Implantable microchips and AI for cattle monitoring
+SUMMER 2025
+INDUSTRIALS
+AGRICULTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AgentHub
+The simulation and evaluation engine for AI agents
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"cocreateSan Francisco, CA, USA
+video production software
+SUMMER 2025
+CONSUMER
+CONTENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SlashySan Francisco, CA, USA
+Cursor for Email
+SUMMER 2025
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"WedgeSan Francisco, CA, USA
+Palantir for Healthcare AI Agents
+SUMMER 2025
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CareSwiftNew York, NY, USA
+AI scribe for Ambulance Reports
+SUMMER 2025
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PangolinSan Francisco, CA, USA
+Identity-aware VPN and proxy for remote access to anything, anywhere.
+SUMMER 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"KestrollSan Francisco, CA, USA
+SUMMER 2025
+B2B
+OPERATIONS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Tesora
+AI-Native Software for Operations and Finance Teams
+SUMMER 2025
+B2B
+OPERATIONS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DeepAware AISan Francisco, CA, USA
+Help AI data centers unlock more compute and become more efficient
+SUMMER 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"StocklineSan Francisco, CA, USA
+AI-native ERP for food wholesalers
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SagekitSan Francisco, CA, USA
+AI workspace for research and writing
+SUMMER 2025
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ProliferateSan Francisco, CA, USA
+The autonomous engineering organization
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"NoriNew York, NY, USA
+AI health coach in your pocket
+FALL 2025
+HEALTHCARE
+CONSUMER HEALTH AND WELLNESS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DeepGrove
+Frontier Intelligence. On Any Device.
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FrizzleSan Francisco, CA, USA
+AI Grading for Teachers
+SUMMER 2025
+EDUCATION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SkopeSan Francisco, CA, USA
+AI Agents for SMB Law Firms.
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OnDeck AIVancouver, BC, Canada
+Analyze any footage, without training a model
+SUMMER 2025
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AlterNew York, NY, USA
+Secure access control and authorization platform for agent workflows
+SUMMER 2025
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Imprezia
+The World's First AI Ad Network.
+SUMMER 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LilacSan Francisco, CA, USA
+We automatically monetize idle GPUs
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Janet AISan Francisco, CA, USA
+The AI-Native Jira
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CyberdeskSan Francisco, CA, USA
+Self learning computer use agent for developers
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PanelsSan Francisco, CA, USA
+Audio Data for AI Labs
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"WaferSan Francisco, CA, USA
+AI that makes AI fast
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Orange Slice
+Agentic sales enrichment spreadsheet
+SUMMER 2025
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Overdrive HealthNew York, NY, USA
+AI Powered Medical Billing
+WINTER 2026
+HEALTHCARE
+HEALTHCARE SERVICES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MonarchaSan Francisco, CA, USA
+An expert for your spatial data
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Return SignalsSan Francisco, CA, USA
+AI luxury concierge for E-commerce brands
+WINTER 2026
+B2B
+RETAIL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LotasSan Francisco, CA, USA
+AI for Data Science and 3D
+SUMMER 2025
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Design ArenaSan Francisco, CA, USA
+World's largest crowdsourced benchmark for AI-generated design
+SUMMER 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"EffiGovSan Francisco, CA, USA
+The AI OS for Cities
+SUMMER 2025
+GOVERNMENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Galactic Resource Utilization Space, Inc. (GRU Space)San Francisco, CA, USA
+Building the First Hotel on the Moon
+WINTER 2026
+INDUSTRIALS
+AVIATION AND SPACE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"bitrig
+Vibe code, test, and deploy Swift apps. All from your iPhone.
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Null LabsSan Francisco, CA, USA
+End-to-end Simulation for Defense Autonomy
+FALL 2025
+INDUSTRIALS
+DEFENSE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LarkSan Francisco, CA, USA
+The E2E testing layer for AI-driven development
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Topological
+Physics-based foundation models for CAD optimization.
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"datafruitSan Francisco, CA, USA
+AI DevOps Engineer
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ContextFortSan Francisco, CA, USA
+Visibility and Controls for Browser Agents
+SUMMER 2025
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ZeroEvalNew York, NY, USA
+Auto-optimizer for AI agents
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Verne RoboticsSan Francisco, CA, USA
+AI models that teach robots new skills in hours
+SUMMER 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PlaygentSan Francisco, CA, USA
+Sandboxes for AI agents
+SUMMER 2025
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Liva AISan Francisco, CA, USA
+Audio & Video Data
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TidySan Francisco, CA, USA
+Does anything you can imagine with a text
+SUMMER 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BidflowNew York, NY, USA
+AI Copilot for Electrical Estimating
+WINTER 2026
+REAL ESTATE AND CONSTRUCTION
+CONSTRUCTION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ShorSan Francisco, CA, USA
+The fastest, most affordable payroll for global teams
+SUMMER 2025
+FINTECH
+PAYMENTS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GolpoSan Francisco, CA, USA
+Most Powerful AI Video Gen Model for Explainer Videos From Documents
+SUMMER 2025
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"gitdot
+A better GItHub
+SUMMER 2025
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LanesurfSan Francisco, CA, USA
+Voice AI for booking freight
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AstorSan Francisco, CA, USA
+AI advisor for retail investors
+SUMMER 2025
+FINTECH
+CONSUMER FINANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Blank BioSan Francisco, CA, USA
+RNA-based AI for better drugs and smarter clinical trials.
+SUMMER 2025
+HEALTHCARE
+THERAPEUTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"truthsystemsSan Francisco, CA, USA
+Automatically blocking risky behavior with real-time governance agents
+SUMMER 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AgentMailSan Francisco, CA, USA
+Email Inboxes for AI Agents
+SUMMER 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TraceRoot.AI
+Open source AI agents auto-fix your production bugs
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"HalluminateSan Francisco, CA, USA
+Data and RL environments to automate knowledge work
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MangoDeskSan Francisco, CA, USA
+RL environments for software engineering
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"The Prompting Company
+We help products get mentioned in ChatGPT.
+SUMMER 2025
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Acrely
+Enterprise Voice Agents
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Dedalus LabsSan Francisco, CA, USA
+Connect any LLM to any MCP tools and create complex agents in minutes.
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Parametric
+Robots for frontline physical labor — starting with laundry
+FALL 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CloseraSan Francisco, CA, USA
+AI employees for commercial real estate
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MeteorSan Francisco, CA, USA
+An AI-Native Browser
+SUMMER 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"NiniteSan Francisco, CA, USA
+Simple third-party app patching and deployment for Windows.
+WINTER 2008
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GETASAPSan Francisco, CA, USA
+8-hour Produce Distribution for Retailers of Any Size
+SUMMER 2025
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AdaptionalSan Francisco, CA, USA
+AI underwriting for insurance
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Prox
+AI agents for third-party logistics
+FALL 2025
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Autonomous Technologies GroupNew York, NY, USA
+Superintelligent financial advisor
+FALL 2025
+FINTECH",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Pingo AI
+AI companion that helps you learn languages
+SUMMER 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Fifth DoorSan Francisco, CA, USA
+Create and play games with AI
+FALL 2025
+CONSUMER
+GAMING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RidSan Francisco, CA, USA
+Sell with a text.
+SUMMER 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CohesiveNew York, NY, USA
+The agentic CRM for blue-collar services
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DocketSan Francisco, CA, USA
+AI agents for web testing
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SureformPalo Alto, CA, USA
+Real-world data for world models and robotics
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Foundation Industries
+We supply hard tech companies with critical components.
+SPRING 2025
+INDUSTRIALS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GodelaSan Francisco, CA, USA
+AI Physics Engine to replace simulations and prototypes
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AegisSan Francisco, CA, USA
+AI Agents to win denied health insurance claims.
+SPRING 2025
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Cascade Space
+Deep space communications as a service
+SPRING 2025
+INDUSTRIALS
+AVIATION AND SPACE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BondSan Francisco, CA, USA
+Your AI Chief of Staff
+SPRING 2025
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BlueshoeBoston, MA, USA
+The AI platform for legal reasoning
+SPRING 2025
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"sieveNew York, NY, USA
+AI + human review to solve data cleaning - accessible via API or Excel
+SPRING 2025
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Airweave
+Context retrieval for AI agents across apps and databases
+SPRING 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TheoremSan Francisco, CA, USA
+Program verification so even your systems engineers can vibecode
+SPRING 2025
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Text.aiSan Francisco, CA, USA
+Alfi - your group chat with social skills to bring friends closer
+SPRING 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"StarSlingSan Francisco, CA, USA
+Cursor for DevOps
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"WavedashSan Francisco, CA, USA
+Play the latest games in your browser with no downloads
+SPRING 2025
+CONSUMER
+GAMING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CactusSan Francisco, CA, USA
+24/7 AI Call Center for Home Services
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LineWiseSan Francisco, CA, USA
+Closing the Frontline Skills Gap with AI
+SPRING 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Code FourSan Francisco, CA, USA
+Modernizing the police workflow.
+SPRING 2025
+GOVERNMENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LumariSan Francisco, CA, USA
+AI Digital Workers for Supply Chain
+SPRING 2025
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"mlopSan Francisco, CA, USA
+Experiment tracking for training ML models
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Den
+Cursor for knowledge workers
+SPRING 2025
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CotoolSan Francisco, CA, USA
+AI Agents for Security Operations Teams
+SPRING 2025
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Nimbic AI
+Automatically write and update internal docs with every code commit.
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Moby AnalyticsParis, Île-de-France, France
+AI financial auditors
+SPRING 2025
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RimbaSan Francisco, CA, USA
+Streamlining Data Capture to Report Creation for Heavy Industries
+SPRING 2025
+INDUSTRIALS
+CLIMATE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AdentrisSan Francisco, CA, USA
+Real-time AI Compliance for Medical Documentation
+SPRING 2025
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ProboSan Francisco, CA, USA
+We help you get compliant while you focus on your business.
+SPRING 2025
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MindFort
+Autonomous Security Agents
+SPRING 2025
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"chrt
+chrt is a logistics platform for time-critical shipping
+SPRING 2025
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Lapel
+Scale personalized service to every customer.
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MesmerSan Francisco, CA, USA
+Cursor for CTOs
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RelixirSan Francisco, CA, USA
+Recursive Self-Improvement (RSI) for Autonomous Employees
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"JanusSan Francisco, CA, USA
+Evaluate AI Agents with Simulation Environments
+SPRING 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Synthetic SocietySan Francisco, CA, USA
+Synthetic Users to Simulate Real Users
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"HemutSan Francisco, CA, USA
+AI-powered operating system for trucking companies.
+SPRING 2025
+B2B
+SUPPLY CHAIN AND LOGISTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ZeroSan Francisco, CA, USA
+AI powered email client that manages your email so you don't have to.
+SPRING 2025
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ValueMate
+Valuemate automates real estate appraisals with AI
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Bramante BiologicsCambridge, MA, USA
+American drug manufacturing
+SPRING 2025
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Saffron Health
+AI-powered care coordination for primary care
+SPRING 2025
+HEALTHCARE
+HEALTHCARE SERVICES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Scalar Field
+Reinventing the trading terminal — one intelligent agent at a time.
+SPRING 2025
+FINTECH",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Eloquent AISan Francisco, CA, USA
+The AI Operator for Financial Services
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MorphoAI
+Software tool for designing robots and machines
+SPRING 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Vassar RoboticsSan Francisco, CA, USA
+Open-source semi-humanoid dev kit → home data → autonomy → 20h/wk
+SPRING 2025
+CONSUMER
+CONSUMER ELECTRONICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CactusSan Francisco, CA, USA
+Low-latency AI engine for mobile devices & wearables
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Boost RoboticsBoston, MA, USA
+Robots for the inspection and maintenance of data centers
+SPRING 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Sygaldry Technologies
+quantum-accelerated AI servers
+SPRING 2025
+INDUSTRIALS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ParaQueryNew York, NY, USA
+Managed GPU-accelerated Spark + SQL at 2x speed and half the cost
+SPRING 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Klavis AI
+Open source MCP integration platform for reliably tool use at scale.
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Third ChairSan Francisco, CA, USA
+Automating complex legal workflows with human lawyers in the loop.
+SPRING 2025
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Vesence
+Cursor for Lawyers. Agentic AI in MS Office.
+SPRING 2025
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PowerMatrixCambridge, England, United Kingdom
+Efficient and compact power supply for AI hardware
+SPRING 2025
+INDUSTRIALS
+ENERGY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"JazzberrySan Francisco, CA, USA
+Building reinforcement learning environments
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Besimple AIRedwood City, CA, USA
+Voice data for AI
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AlkaliSan Francisco, CA, USA
+Your Copilot for Building Chemical Projects
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Human BehaviorSan Francisco, CA, USA
+Understand your users beyond the numbers
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"QualGentSan Francisco, CA, USA
+AI Mobile App Quality Assurance Tester
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Nixo
+The first ops platform for forward deployed engineers
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PrismSan Francisco, CA, USA
+AI for the next generation of media
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Novoflow
+AI employees that automate medical operations for clinics.
+SPRING 2025
+HEALTHCARE
+HEALTHCARE SERVICES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ThetaSan Francisco, CA, USA
+Specialized AI for Every Job
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LyraSan Francisco, CA, USA
+AI native meeting platform
+SPRING 2025
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CleonNew York, NY, USA
+AI agents for hotels & resorts
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"throxy
+Vertical AI agents that run the sales funnel on autopilot
+SPRING 2025
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LucisParis, Île-de-France, France
+Function Health for Europe
+SPRING 2025
+HEALTHCARE
+CONSUMER HEALTH AND WELLNESS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Flott HQ
+AI-native operating system for vehicle fleet management
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CrimsonLondon, England, United Kingdom
+The AI Associate for Litigation Lawyers
+SPRING 2025
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Casco
+Autonomous security testing for web apps, APIs, cloud, and AI systems
+SPRING 2025
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"NomiSan Francisco, CA, USA
+Realtime Sales Copilot
+SPRING 2025
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MorphikSan Francisco, CA, USA
+Open-source multimodal search for AI apps
+SPRING 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RunRLSan Francisco, CA, USA
+Reinforcement learning as a service
+SPRING 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Ticket Wallet
+AI-optimized ticket resale
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Kaizen
+Automate anything on the web.
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"HABITEl Segundo, CA, USA
+Conversational robots for physical businesses.
+SPRING 2025
+B2B
+RETAIL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ClideySan Francisco, CA, USA
+Model your organization. Run it in real time.
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Opusense AI
+AI for Field Inspection Reports
+SPRING 2025
+REAL ESTATE AND CONSTRUCTION
+CONSTRUCTION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Labric
+The data layer for scientific research
+SPRING 2025
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Photonium
+AI-Powered Optical Consulting & Software
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SixtyfourSan Francisco, CA, USA
+People Intelligence at Scale
+SPRING 2025
+B2B
+OPERATIONS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TegoreSan Francisco, CA, USA
+Your new AI-powered math tutor.
+SPRING 2025
+EDUCATION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CladoSan Francisco, CA, USA
+Deep Research for People
+SPRING 2025
+B2B
+RECRUITING AND TALENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Combinely
+AI coworker for tax teams
+SPRING 2025
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"VoiceOSSan Francisco, CA, USA
+The Siri for Productivity
+SPRING 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ChironSan Francisco, CA, USA
+Grammarly for Math ✏️
+SPRING 2025
+EDUCATION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Jeevy Fabrication
+AI Driven EPC - Weld Fabrication Contractor
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Trapeze
+AI-native Zocdoc
+SPRING 2025
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TinfoilSan Francisco, CA, USA
+Tinfoil makes your AI workflows secure, verifiable, and private.
+SPRING 2025
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"The LLM Data CompanySan Francisco, CA, USA
+Frontier models for critical domains
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RefreshSan Francisco, CA, USA
+Evals and environments for computer use and software engineering work
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ParsewiseLondon, England, United Kingdom
+AI Agents for Risk Decisions
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Better AuthSan Francisco, CA, USA
+The authentication framework for TypeScript
+SPRING 2025
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Bluejay
+The world's first quality assurance agency for voice & text AI.
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"KestralSan Francisco, CA, USA
+We automate your entire product development lifecycle.
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AttuneSan Francisco, CA, USA
+Faster builds, zero effort.
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PgDogRemote
+Scaling engine for PostgreSQL
+SPRING 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Kirana AINew York, NY, USA
+AI manager for physical stores
+SPRING 2025
+B2B
+RETAIL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Mbodi AINew York, NY, USA
+Industrial Robots that Act Like Humans
+SPRING 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PercivalSan Francisco, CA, USA
+Accelerating data analysis for research
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TypeOS
+AI that sounds like you, where you work.
+SPRING 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"YouLearn
+AI tutor for each student.
+SPRING 2025
+EDUCATION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"stratifySan Francisco, CA, USA
+AI agents that help you understand your customers' needs
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SimSan Francisco, CA, USA
+Open source platform to build AI agent workflows
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ClarmSan Francisco, CA, USA
+Capture inbound revenue whilst you build
+SPRING 2025
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BelugaSan Francisco, CA, USA
+Influencer marketing that converts
+SPRING 2025
+B2B
+MARKETING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Kaelio
+The intelligence layer for Customer Success
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DolphinNew York, NY, USA
+Dolphin is a startup in a box.
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Zeon SystemsSan Francisco, CA, USA
+AI-powered robotics for scientific lab automation.
+SPRING 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"The Robot Learning CompanySan Francisco, CA, USA
+The infrastructure that robot intelligence is built and deployed on.
+SPRING 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"HelixDBLondon, England, United Kingdom
+The fastest & most scalable graph-vector database on the market
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Chonkie
+Deep research on autopilot
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Almond
+Robots designed for the era of AI
+SPRING 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Claim HealthNew York, NY, USA
+AI Revenue Platform for Post-Acute Care
+SPRING 2025
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CapacitiveSan Francisco, CA, USA
+The data gateway for agents.
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AcoliteNew York, NY, USA
+AI Teammates for Insurance Agencies
+SPRING 2025
+FINTECH
+INSURANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RaloSan Francisco, CA, USA
+Find Your Best Mortgage Deal
+SPRING 2025
+FINTECH
+CONSUMER FINANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AuctorNew York, NY, USA
+The agentic operating system for modern system integrators.
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"neoncoral
+🪸 AI consumer social
+SPRING 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Galen AI
+Personal AI healthcare agent, powered by clinical and wearable data.
+SPRING 2025
+HEALTHCARE
+CONSUMER HEALTH AND WELLNESS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SynthioLabsSan Francisco, CA, USA
+Agentic AI platform for Pharma GTM teams
+SPRING 2025
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Cua
+Docker for Computer-use Agents
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Minerva
+AI native accounting firm
+SPRING 2025
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"GroundControlSan Francisco, CA, USA
+Vertical AI for highly-regulated manufacturing
+SPRING 2025
+INDUSTRIALS
+AVIATION AND SPACE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Avallon AI
+AI agents for insurance claims operations
+SPRING 2025
+FINTECH
+INSURANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SerafisSan Francisco, CA, USA
+The AI knowledge graph for institutional investors
+SUMMER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Bloom
+Build and share mobile apps in seconds
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"cubicLondon, England, United Kingdom
+AI-powered code review platform
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Notus Autonomous SystemsSan Francisco, CA, USA
+Swarm robotics and full AI-command hierarchy integration
+SPRING 2025
+INDUSTRIALS
+AVIATION AND SPACE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AutostepSan Francisco, CA, USA
+Uncover repetitive tasks and automate them
+SPRING 2025
+B2B
+OPERATIONS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Golf
+Agentic AI Security and Governance
+SPRING 2025
+B2B
+SECURITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BitBoardSan Francisco, CA, USA
+The best way to use AI for spreadsheets.
+SPRING 2025
+B2B
+OPERATIONS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"nao LabsSan Francisco, CA, USA
+Open Source Analytics Agent
+SPRING 2025
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Vybe
+Secure internal apps. Built by AI in seconds. Powered by your data.
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AravoltaSan Francisco, CA, USA
+Software to monitor, control, and optimize data centers.
+SPRING 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"KashikoiSan Francisco, CA, USA
+Simulation Engine for Benchmarking AI Products
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Plexe
+Open-source agents to build predictive ML models from a prompt
+SPRING 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RescueTimeSeattle, WA, USA
+Take Back Control of your Time
+WINTER 2008
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FrekilSan Francisco, CA, USA
+Intelligence Layer for Clinical Real World Data (RWD)
+SPRING 2025
+HEALTHCARE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ChestnutSan Francisco, CA, USA
+The first AI mortgage lender
+SPRING 2025
+FINTECH
+CREDIT AND LENDING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Red Barn Robotics
+A Roomba for weeds on a farm.
+WINTER 2025
+INDUSTRIALS
+AGRICULTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"QFEXLondon, England, United Kingdom
+24/7 Global Stock Exchange
+SPRING 2025
+FINTECH
+BANKING AND EXCHANGE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BlaxelSan Francisco, CA, USA
+The perpetual sandbox platform
+SPRING 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MentraSan Francisco, CA, USA
+Building the open source smart glasses operating system.
+WINTER 2025
+CONSUMER
+VIRTUAL AND AUGMENTED REALITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Wayline
+AI voice for property managers
+SUMMER 2025
+REAL ESTATE AND CONSTRUCTION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BlindPay
+Stablecoin API for global payments
+WINTER 2025
+FINTECH
+PAYMENTS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Ambral
+AI Account Managers
+SUMMER 2025
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Vantel
+AI Platform for Commercial Insurance Brokerages
+WINTER 2025
+FINTECH
+INSURANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Fira
+Financial research platform for investment firms
+WINTER 2025
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"assistant-uiSan Francisco, CA, USA
+Open Source React.js Library for AI Chat
+WINTER 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Artifact
+An Collaborative, AI-native IDE for Hardware Engineers
+WINTER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AxalSan Francisco, CA, USA
+Automate Data Entry From Inbox to ERP
+WINTER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FluidizeSan Francisco, CA, USA
+Helping scientists and engineers run experiments with AI.
+SUMMER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"DexSan Francisco, CA, USA
+The AI Coworker in Chrome
+WINTER 2025
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TrainLoopSan Francisco, CA, USA
+Reasoning Fine-Tuning
+WINTER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Candid
+The hiring platform for exceptional talent
+WINTER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"SAMMY Labs
+SAMMY Labs, the knowledge layer for your people and AI
+WINTER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Instinct
+Building lunar landers
+WINTER 2025
+INDUSTRIALS
+AVIATION AND SPACE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Mercura
+AI Quote and Order Automation for Distributors & Manufacturers
+WINTER 2025
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"LightboxSan Francisco, CA, USA
+Cursor for Content Creation
+WINTER 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Cedar
+The open source copilot for any app
+WINTER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Browser UseSan Francisco, CA, USA
+Leading open-source web agent project with 50k stars in 3 months
+WINTER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TamLabsSan Francisco, CA, USA
+Cursor for Microsoft Word
+WINTER 2025
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ErgoSan Francisco, CA, USA
+AI Agents for Revenue Teams
+WINTER 2025
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CopyCatSan Francisco, CA, USA
+AI-Powered Automation to Transform Your Back Office
+WINTER 2025
+B2B
+OPERATIONS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Paratus HealthMenlo Park, CA, USA
+Medical Voice Agents for Patient Management
+WINTER 2025
+HEALTHCARE
+HEALTHCARE IT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AtlogNew York, NY, USA
+Voice AI That Won't Get You Sued
+SPRING 2025
+B2B
+OPERATIONS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Butter
+Muscle Memory Cache for Agents
+WINTER 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"BluebookSan Francisco, CA, USA
+AI for accounting
+WINTER 2025
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"TensorPool
+Vercel For GPUs
+WINTER 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OpineLondon, England, United Kingdom
+Opinionated AI
+SPRING 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Dalus
+AI-Powered Hardware System Design Software
+WINTER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RoarkSan Francisco, CA, USA
+Test, monitor, and improve your voice agents
+WINTER 2025
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Rebolt
+Build apps and agents by speaking with AI
+WINTER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Spott
+AI-native ATS/CRM for recruiting firms
+WINTER 2025
+B2B
+RECRUITING AND TALENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"WozSan Francisco, CA, USA
+AI platform enabling anyone to build and scale software businesses
+WINTER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Proception Inc
+Making humanoids dexterous enough to thread a needle
+WINTER 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CorsairNew York, NY, USA
+Integration Layer for AI Agents 🦞
+WINTER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Wildcard
+Sell Products in ChatGPT Shopping
+WINTER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Permitify
+AI co-pilot for building plan review and building code compliance
+WINTER 2025
+REAL ESTATE AND CONSTRUCTION
+CONSTRUCTION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Reditus SpaceAtlanta, GA, USA
+Reusable Satellites for zero-g manufacturing
+WINTER 2025
+INDUSTRIALS
+AVIATION AND SPACE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Optifye.aiSan Francisco, CA, USA
+AI performance monitoring for factory workers
+WINTER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"PinchRemote
+Real-time AI Voice Translation for Developers
+WINTER 2025
+B2B
+PRODUCTIVITY",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"RetrofitNew York, NY, USA
+A vintage marketplace curated by AI
+WINTER 2025
+CONSUMER
+APPAREL AND COSMETICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"ArchonSan Francisco, CA, USA
+We help software companies sell to government.
+WINTER 2025
+GOVERNMENT",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Forge AutomationToronto, ON, Canada
+Software Enabled CNC Parts Supplier
+WINTER 2025
+INDUSTRIALS
+MANUFACTURING AND ROBOTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MastraRemote
+The Javascript framework for building AI agents, from the Gatsby devs
+WINTER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"AfterQuerySan Francisco, CA, USA
+Research lab investigating the boundaries of AI capabilities.
+WINTER 2025
+B2B
+INFRASTRUCTURE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MisprintNew York, NY, USA
+Misprint is building Robinhood for Pokemon cards
+WINTER 2025
+CONSUMER",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"FuseAI
+The only sales software you will ever need.
+WINTER 2025
+B2B
+SALES",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Miyagi Labs
+AI tutors for exam prep
+WINTER 2025
+EDUCATION",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Artificial SocietiesLondon, England, United Kingdom
+We build networks of AI personas that simulate stakeholder opinions
+WINTER 2025
+B2B
+ANALYTICS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OpenIntakeNew York, NY, USA
+The AI Front Door For Law Firms
+WINTER 2025
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Peppr AI
+Self-improving knowledge base synthesizing scattered company data
+WINTER 2025
+B2B
+ENGINEERING, PRODUCT AND DESIGN",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"InfiniteSan Francisco, CA, USA
+Global B2B Stablecoin Processor
+WINTER 2025
+FINTECH
+PAYMENTS",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Sennu AISan Francisco, CA, USA
+AI Code Review for Salesforce Development
+WINTER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Orbital Operations
+High Thrust Space Vehicles for Satellite Defense
+WINTER 2025
+INDUSTRIALS
+AVIATION AND SPACE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"MeshSan Francisco, CA, USA
+Eliminating accrual spreadsheets for faster month-end
+WINTER 2025
+B2B
+FINANCE AND ACCOUNTING",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"OutlitSan Francisco, CA, USA
+Customer Context for Agents
+WINTER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"Tire SwingNew York, NY, USA
+AI Powered Affordable Housing Eligibility
+WINTER 2025
+B2B
+LEGAL",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"HarperSan Francisco, CA, USA
+AI-native commercial insurance brokerage
+WINTER 2025
+FINTECH
+INSURANCE",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+"CalltreeSan Francisco, CA, USA
+Enterprise-grade AI support reps for call centers
+WINTER 2025
+B2B",Unknown,YC Startup,Early,YC Directory,,,,,,Other,10
+Learning Demographic-Conditioned Mobility Trajecto,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Learning Demographic-Conditioned Mobility Trajectories with Aggregate Supervision | No link available,,,,,AI / Agents,7
+Speculative Speculative Decoding,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Speculative Speculative Decoding | No link available,,,,,AI / Agents,7
+On Geometry Regularization in Autoencoder Reduced-,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,On Geometry Regularization in Autoencoder Reduced-Order Models with Latent Neural ODE Dynamics | No link available,,,,,AI / Agents,7
+Guiding Sparse Neural Networks with Neurobiologica,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Guiding Sparse Neural Networks with Neurobiological Principles to Elicit Biologically Plausible Representations | No link available,,,,,AI / Agents,7
+SynthCharge: An Electric Vehicle Routing Instance,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,SynthCharge: An Electric Vehicle Routing Instance Generator with Feasibility Screening to Enable Learning-Based Optimization and Benchmarking | No link available,,,,,AI / Agents,7
+Inverse Reconstruction of Shock Time Series from S,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Inverse Reconstruction of Shock Time Series from Shock Response Spectrum Curves using Machine Learning | No link available,,,,,AI / Agents,7
+Coalgebras for categorical deep learning: Represen,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Coalgebras for categorical deep learning: Representability and universal approximation | No link available,,,,,AI / Agents,7
+Adaptive Methods Are Preferable in High Privacy Se,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Adaptive Methods Are Preferable in High Privacy Settings: An SDE Perspective | No link available,,,,,AI / Agents,7
+Stabilized Adaptive Loss and Residual-Based Colloc,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Stabilized Adaptive Loss and Residual-Based Collocation for Physics-Informed Neural Networks | No link available,,,,,AI / Agents,7
+I-CAM-UV: Integrating Causal Graphs over Non-Ident,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,I-CAM-UV: Integrating Causal Graphs over Non-Identical Variable Sets Using Causal Additive Models with Unobserved Variables | No link available,,,,,AI / Agents,7
+Understanding and Mitigating Dataset Corruption in,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Understanding and Mitigating Dataset Corruption in LLM Steering | No link available,,,,,AI / Agents,7
+"Less Noise, Same Certificate: Retain Sensitivity f",Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,"Less Noise, Same Certificate: Retain Sensitivity for Unlearning | No link available",,,,,AI / Agents,7
+Information Routing in Atomistic Foundation Models,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Information Routing in Atomistic Foundation Models: How Equivariance Creates Linearly Disentangled Representations | No link available,,,,,AI / Agents,7
+Torus embeddings,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Torus embeddings | No link available,,,,,AI / Agents,7
+Joint Training Across Multiple Activation Sparsity,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Joint Training Across Multiple Activation Sparsity Regimes | No link available,,,,,AI / Agents,7
+From Complex Dynamics to DynFormer: Rethinking Tra,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,From Complex Dynamics to DynFormer: Rethinking Transformers for PDEs | No link available,,,,,AI / Agents,7
+Multi-Scale Adaptive Neighborhood Awareness Transf,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Multi-Scale Adaptive Neighborhood Awareness Transformer For Graph Fraud Detection | No link available,,,,,AI / Agents,7
+Why Adam Can Beat SGD: Second-Moment Normalization,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Why Adam Can Beat SGD: Second-Moment Normalization Yields Sharper Tails | No link available,,,,,AI / Agents,7
+On the Expressive Power of Transformers for Maxout,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,On the Expressive Power of Transformers for Maxout Networks and Continuous Piecewise Linear Functions | No link available,,,,,AI / Agents,7
+Reinforcement Learning with Symbolic Reward Machin,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Reinforcement Learning with Symbolic Reward Machines | No link available,,,,,AI / Agents,7
+Incremental Graph Construction Enables Robust Spec,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Incremental Graph Construction Enables Robust Spectral Clustering of Texts | No link available,,,,,AI / Agents,7
+IoUCert: Robustness Verification for Anchor-based,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,IoUCert: Robustness Verification for Anchor-based Object Detectors | No link available,,,,,AI / Agents,7
+cPNN: Continuous Progressive Neural Networks for E,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,cPNN: Continuous Progressive Neural Networks for Evolving Streaming Time Series | No link available,,,,,AI / Agents,7
+Step-Level Sparse Autoencoder for Reasoning Proces,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Step-Level Sparse Autoencoder for Reasoning Process Interpretation | No link available,,,,,AI / Agents,7
+SEHFS: Structural Entropy-Guided High-Order Correl,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,SEHFS: Structural Entropy-Guided High-Order Correlation Learning for Multi-View Multi-Label Feature Selection | No link available,,,,,AI / Agents,7
+Breaking the Prototype Bias Loop: Confidence-Aware,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Breaking the Prototype Bias Loop: Confidence-Aware Federated Contrastive Learning for Highly Imbalanced Clients | No link available,,,,,AI / Agents,7
+Why Does RLAIF Work At All?,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Why Does RLAIF Work At All? | No link available,,,,,AI / Agents,7
+On the Topology of Neural Network Superlevel Sets,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,On the Topology of Neural Network Superlevel Sets | No link available,,,,,AI / Agents,7
+LAGO: A Local-Global Optimization Framework Combin,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,LAGO: A Local-Global Optimization Framework Combining Trust Region Methods and Bayesian Optimization | No link available,,,,,AI / Agents,7
+Integrating Homomorphic Encryption and Synthetic D,Researchers,AI Research / Frontier,Pre-Company,Arxiv AI Papers,Integrating Homomorphic Encryption and Synthetic Data in FL for Privacy and Learning Quality | No link available,,,,,AI / Agents,7
+Jared McCarthy (SO User),Jared McCarthy,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+Booboo (SO User),Booboo,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+David Maze (SO User),David Maze,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+MrXerios (SO User),MrXerios,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+jsbueno (SO User),jsbueno,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+mozway (SO User),mozway,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+wohlstad (SO User),wohlstad,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+jonrsharpe (SO User),jonrsharpe,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+Shantanu Gupta (SO User),Shantanu Gupta,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+Mark Tolonen (SO User),Mark Tolonen,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+Er... (SO User),Er...,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+nonhuman (SO User),nonhuman,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+Anerdw (SO User),Anerdw,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+HybridMoments (SO User),HybridMoments,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+Dunes (SO User),Dunes,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+furas (SO User),furas,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+Kelly Bundy (SO User),Kelly Bundy,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+John travolta (SO User),John travolta,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+simon (SO User),simon,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
+David (SO User),David,Deep Tech,Pre-startup,StackOverflow,High reputation technical user,,,,,Other,0
